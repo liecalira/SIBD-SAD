@@ -1,0 +1,125 @@
+/* Scholar Portal Styles */
+:root {
+  --role-accent: #123663;
+}
+
+.scholar-hero-card {
+  background: linear-gradient(135deg, #123663 0%, #1b4d89 100%);
+  color: #ffffff;
+  border: 1px solid #123663;
+  border-radius: var(--radius-md);
+  padding: 22px 24px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.scholar-hero-card h2 {
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 4px;
+}
+
+.scholar-hero-card p {
+  font-size: 0.875rem;
+  color: #dbeafe;
+}
+
+.scholar-hero-metrics {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  flex-wrap: wrap;
+}
+
+.hero-metric-box {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.hero-metric-box span {
+  font-size: 0.75rem;
+  color: #bfdbfe;
+}
+
+.hero-metric-box strong {
+  font-family: var(--font-display);
+  font-size: 1.375rem;
+  font-weight: 700;
+  color: #ffffff;
+  font-variant-numeric: tabular-nums;
+}
+
+.profile-banner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 20px;
+}
+
+.profile-photo-lg {
+  width: 88px;
+  height: 88px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid var(--border-strong);
+  background-color: var(--navy-100);
+  flex-shrink: 0;
+}
+
+.slot-meter {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 180px;
+}
+
+.slot-meter-head {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.78rem;
+  color: var(--ink-600);
+}
+
+.rsvp-group {
+  display: inline-flex;
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+}
+
+.rsvp-group input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.rsvp-group label {
+  padding: 7px 14px;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--ink-600);
+  background-color: var(--surface);
+  cursor: pointer;
+  border-right: 1px solid var(--border);
+  white-space: nowrap;
+}
+
+.rsvp-group label:last-of-type {
+  border-right: none;
+}
+
+.rsvp-group input:checked + label.rsvp-yes {
+  background-color: var(--success-bg);
+  color: var(--success-fg);
+}
+
+.rsvp-group input:checked + label.rsvp-no {
+  background-color: var(--neutral-bg);
+  color: var(--ink-900);
+}
