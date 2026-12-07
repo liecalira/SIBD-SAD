@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Settings — SIBD Member Personal Portal | Soroptimized</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/member.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <input type="checkbox" id="sidebar-toggle" class="sidebar-toggle-input" aria-label="Toggle navigation menu" />
+      <label for="sidebar-toggle" class="sidebar-backdrop" aria-hidden="true"></label>
+      <aside class="sidebar" aria-label="Member Navigation">
+        <div class="sidebar-brand">
+          <div class="brand-mark"><img src="/assets/aistudio/sorop_logo_e7414180.png" alt="Soroptimized Logo" class="brand-logo-img" /></div>
+          <div class="brand-text"><span class="brand-title">Soroptimized</span><span class="brand-sub">SIBD Member Personal Portal</span></div>
+          <label for="sidebar-toggle" class="sidebar-close-btn" aria-label="Close navigation">&times;</label>
+        </div>
+        <nav class="sidebar-nav">
+          <a href="dashboard.html" class="nav-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="9"/><rect x="14" y="3" width="7" height="5"/><rect x="14" y="12" width="7" height="9"/><rect x="3" y="16" width="7" height="5"/></svg><span>Dashboard</span></a>
+          <a href="profile.html" class="nav-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span>My Profile</span></a>
+          <a href="attendance.html" class="nav-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 11 12 14 22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg><span>My Attendance</span></a>
+          <a href="announcements.html" class="nav-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l18-5v12L3 13v-2z"/><path d="M11.6 16.8a3 3 0 1 1-5.8-1.6"/></svg><span>Announcements</span></a>
+          <a href="notifications.html" class="nav-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg><span>Notifications</span><span class="nav-count">2</span></a>
+          <a href="settings.html" class="nav-link active"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg><span>Settings</span></a>
+        </nav>
+        <div class="sidebar-footer">
+          <div class="sidebar-user"><div class="sidebar-avatar-initials">AI</div><div class="sidebar-user-meta"><div class="sidebar-user-name">Arlene D. Ilagan</div><div class="sidebar-user-role">Committee Member · SIBD-M-004</div></div></div>
+          <a href="../index.html" class="logout-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/></svg><span>Logout</span></a>
+        </div>
+      </aside>
+
+      <div class="main-workspace">
+        <header class="topbar">
+          <div class="topbar-left">
+            <label for="sidebar-toggle" class="mobile-menu-btn" aria-label="Open menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg></label>
+            <div class="breadcrumb-group"><div class="breadcrumb"><a href="dashboard.html">SIBD Member Personal Portal</a><span>/</span><span>Settings</span></div><div class="topbar-title">Settings</div></div>
+          </div>
+          <div class="topbar-right">
+            <a href="profile.html" class="topbar-profile"><div class="topbar-avatar-initials">AI</div><div class="topbar-user-info"><span class="topbar-user-name">Arlene D. Ilagan</span><span class="topbar-user-role">SIBD Member</span></div></a>
+          </div>
+        </header>
+
+        <main class="content">
+          <div class="page-header"><div class="page-heading"><h1>Settings</h1></div></div>
+
+          <section class="card">
+            <div class="card-header"><div><h2 class="card-title">Account Security &amp; Password</h2></div></div>
+            <form action="#m-set-ok" method="get" class="form-grid">
+              <div class="form-group full"><label class="form-label">Current Password</label><input type="password" class="form-input" placeholder="Enter current password" /></div>
+              <div class="form-group"><label class="form-label">New Password (min. 8 characters)</label><input type="password" class="form-input" placeholder="Enter new password" /></div>
+              <div class="form-group"><label class="form-label">Confirm New Password</label><input type="password" class="form-input" placeholder="Confirm new password" /></div>
+              <div class="form-group full form-actions"><button type="submit" class="btn btn-primary">Change Password</button></div>
+            </form>
+          </section>
+
+          <section class="card">
+            <div class="card-header"><div><h2 class="card-title">Notification Preferences</h2></div></div>
+            <div class="toggle-row"><div class="toggle-info"><strong>Member Announcements</strong><span>Receive alerts when the President publishes member or joint notices.</span></div><label class="switch"><input type="checkbox" checked /><span class="switch-slider"></span></label></div>
+            <div class="toggle-row"><div class="toggle-info"><strong>Meeting &amp; Event Attendance Alerts</strong><span>Receive reminders for general assemblies and community outreach programs.</span></div><label class="switch"><input type="checkbox" checked /><span class="switch-slider"></span></label></div>
+            <div class="form-actions"><a href="#m-set-ok" class="btn btn-primary">Save Preferences</a></div>
+          </section>
+
+          <section class="card">
+            <div class="card-header"><div><h2 class="card-title">Permitted Account Summary</h2></div><a href="../index.html" class="btn btn-danger-outline btn-sm">Log Out</a></div>
+            <dl class="kv-list">
+              <div class="kv-item"><dt>Full Name</dt><dd>Arlene D. Ilagan</dd></div>
+              <div class="kv-item"><dt>Member Code</dt><dd class="mono">SIBD-M-004</dd></div>
+              <div class="kv-item"><dt>Email</dt><dd>arlene.ilagan@sibd.org.ph</dd></div>
+              <div class="kv-item"><dt>Role / Position</dt><dd>Committee Member</dd></div>
+            </dl>
+          </section>
+        </main>
+      </div>
+    </div>
+    <div id="m-set-ok" class="modal-overlay"><a href="#" class="modal-backdrop-close"></a><div class="modal-dialog"><div class="modal-head"><h2>Settings Saved</h2><a href="#" class="modal-close">&times;</a></div><p class="item-desc">Your password and notification settings have been updated in this prototype.</p><div class="form-actions" style="margin-top: 16px;"><a href="#" class="btn btn-primary">Done</a></div></div></div>
+  </body>
+</html>

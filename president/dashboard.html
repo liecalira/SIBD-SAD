@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dashboard — President | Soroptimized</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/president.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <input type="checkbox" id="sidebar-toggle" class="sidebar-toggle-input" aria-label="Toggle navigation menu" />
+      <label for="sidebar-toggle" class="sidebar-backdrop" aria-hidden="true"></label>
+      <aside class="sidebar" aria-label="President Navigation">
+        <div class="sidebar-brand">
+          <div class="brand-mark"><img src="/assets/aistudio/sorop_logo_e7414180.png" alt="Soroptimized Logo" class="brand-logo-img" /></div>
+          <div class="brand-text"><span class="brand-title">Soroptimized</span><span class="brand-sub">President · Full Admin</span></div>
+          <label for="sidebar-toggle" class="sidebar-close-btn" aria-label="Close navigation">&times;</label>
+        </div>
+        <nav class="sidebar-nav">
+          <a href="dashboard.html" class="nav-link active"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="9"/><rect x="14" y="3" width="7" height="5"/><rect x="14" y="12" width="7" height="9"/><rect x="3" y="16" width="7" height="5"/></svg><span>Dashboard</span></a>
+          <a href="members.html" class="nav-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg><span>Members Profile</span></a>
+          <a href="scholars.html" class="nav-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg><span>Scholars Profile</span></a>
+          <a href="decisions.html" class="nav-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 11 12 14 22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg><span>Scholarship Decisions</span><span class="nav-count">1</span></a>
+          <a href="announcements.html" class="nav-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l18-5v12L3 13v-2z"/><path d="M11.6 16.8a3 3 0 1 1-5.8-1.6"/></svg><span>Announcement Management</span></a>
+          <a href="reports.html" class="nav-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg><span>Reports and Analytics</span></a>
+          <a href="users.html" class="nav-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="8.5" cy="7" r="4"/><line x1="20" y1="8" x2="20" y2="14"/><line x1="23" y1="11" x2="17" y2="11"/></svg><span>User &amp; Role Management</span></a>
+          <a href="settings.html" class="nav-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg><span>Settings and Audit Log</span></a>
+        </nav>
+        <div class="sidebar-footer">
+          <div class="sidebar-user">
+            <div class="sidebar-avatar-initials">ES</div>
+            <div class="sidebar-user-meta"><div class="sidebar-user-name">President</div><div class="sidebar-user-role">President · SIBD</div></div>
+          </div>
+          <a href="../index.html" class="logout-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/></svg><span>Logout</span></a>
+        </div>
+      </aside>
+
+      <div class="main-workspace">
+        <header class="topbar">
+          <div class="topbar-left">
+            <label for="sidebar-toggle" class="mobile-menu-btn" aria-label="Open menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg></label>
+            <div class="breadcrumb-group"><div class="breadcrumb"><span>President · Full Administrative Portal</span></div><div class="topbar-title">Dashboard</div></div>
+          </div>
+          <div class="topbar-right">
+            <details class="notif-dropdown">
+              <summary aria-label="Notifications"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg><span class="notif-badge-num">3</span></summary>
+              <div class="notif-panel"><div class="notif-panel-head"><span>Executive Alerts</span><a href="decisions.html">Decisions</a></div><div class="notif-panel-list"><div class="notif-panel-item unread"><span class="notif-panel-title">Forwarded Recommendation #2</span><span class="notif-panel-meta">Danica Rose Macatangay · LYD Award</span></div><div class="notif-panel-item unread"><span class="notif-panel-title">2 Officer Reports Submitted</span><span class="notif-panel-meta">Secretary &amp; ATE Chair · Pending Review</span></div></div></div>
+            </details>
+            <a href="settings.html" class="topbar-profile">
+              <div class="topbar-avatar-initials">ES</div>
+              <div class="topbar-user-info"><span class="topbar-user-name">President</span><span class="topbar-user-role">Club President</span></div>
+            </a>
+          </div>
+        </header>
+
+        <main class="content">
+          <section class="welcome-banner">
+            <div>
+              <div class="welcome-kicker">Soroptimist International of Batangas Downtown</div>
+              <h1>Welcome, President!</h1>
+            </div>
+            <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+              <a href="decisions.html" class="btn btn-primary">Final Decisions (1)</a>
+              <a href="reports.html" class="btn btn-secondary">Reports &amp; Analytics</a>
+            </div>
+          </section>
+
+          <section class="kpi-grid">
+            <div class="kpi-card"><span class="kpi-label">Total Members</span><span class="kpi-value">6</span><span class="kpi-meta">5 Active · 1 Honorary</span></div>
+            <div class="kpi-card"><span class="kpi-label">Total Scholars</span><span class="kpi-value">5</span><span class="kpi-meta">4 Active · 1 Pending Renewal</span></div>
+            <div class="kpi-card"><span class="kpi-label">Active Scholarships</span><span class="kpi-value">3</span><span class="kpi-meta">ATE, LYD, DIBI programs</span></div>
+            <div class="kpi-card"><span class="kpi-label">Awaiting Evaluation</span><span class="kpi-value">1</span><span class="kpi-meta">Under ATE Chair Review</span></div>
+            <div class="kpi-card"><span class="kpi-label">Forwarded Recommendations</span><span class="kpi-value">1</span><span class="kpi-meta"><a href="decisions.html" style="color: #2867b2; font-weight: 600;">Make final decision &rarr;</a></span></div>
+          </section>
+
+          <div class="grid-2">
+            <section class="card">
+              <div class="card-header">
+                <div><h2 class="card-title">Scholarship Recommendations Forwarded by ATE Chair</h2><p class="card-subtitle">Endorsed by ATE Chairperson for President final sign-off</p></div>
+                <a href="decisions.html" class="card-link">Open Queue &rarr;</a>
+              </div>
+              <div class="table-wrap">
+                <table class="data-table">
+                  <thead><tr><th>Scholar &amp; Program</th><th>ATE Recommendation</th><th>Action</th></tr></thead>
+                  <tbody>
+                    <tr>
+                      <td><span class="cell-primary">Danica Rose Macatangay</span><span class="cell-sub">Live Your Dream (LYD) Award · TESDA Cookery</span></td>
+                      <td><span class="status-tag status-info">Recommended for Approval</span><span class="cell-sub">Forwarded 2026-11-27</span></td>
+                      <td><a href="#modal-final-decision" class="btn btn-primary btn-sm">Make Final Decision</a></td>
+                    </tr>
+                    <tr>
+                      <td><span class="cell-primary">Alyssa Joy Manalo</span><span class="cell-sub">ATE Scholarship Program · BSU Civil Engineering</span></td>
+                      <td><span class="status-tag status-success">Approved</span><span class="cell-sub">Decided 2026-09-20</span></td>
+                      <td><a href="decisions.html" class="btn btn-secondary btn-sm">View Record</a></td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </section>
+
+            <section class="card">
+              <div class="card-header">
+                <div><h2 class="card-title">Submitted Reports from Recording Secretary &amp; ATE Chair</h2><p class="card-subtitle">Inspect official chapter and scholar monitoring submissions</p></div>
+                <a href="reports.html" class="card-link">All Reports &rarr;</a>
+              </div>
+              <div class="table-wrap">
+                <table class="data-table">
+                  <thead><tr><th>Report Title</th><th>Submitted By</th><th>Status</th><th>Action</th></tr></thead>
+                  <tbody>
+                    <tr>
+                      <td><span class="cell-primary">Q4 Outreach &amp; Assembly Member Attendance Report</span><span class="cell-sub">2026-12-01</span></td>
+                      <td>Atty. Clarissa Mendoza</td>
+                      <td><span class="status-tag status-warn">Submitted</span></td>
+                      <td><a href="#modal-inspect-report" class="btn btn-primary btn-sm">Inspect</a></td>
+                    </tr>
+                    <tr>
+                      <td><span class="cell-primary">1st Semester Academic Standing &amp; Probation Summary</span><span class="cell-sub">2026-12-05</span></td>
+                      <td>ATE Chairperson</td>
+                      <td><span class="status-tag status-warn">Submitted</span></td>
+                      <td><a href="#modal-inspect-report" class="btn btn-primary btn-sm">Inspect</a></td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </section>
+          </div>
+
+          <div class="grid-2">
+            <section class="card">
+              <div class="card-header"><div><h2 class="card-title">Membership Overview</h2><p class="card-subtitle">6 Official SIBD Chapter Members</p></div></div>
+              <div class="donut-wrap">
+                <div class="donut-ring" style="background: conic-gradient(#2867b2 0deg 300deg, #123663 300deg 360deg);">
+                  <div class="donut-hole"><strong>6</strong><span>Members</span></div>
+                </div>
+                <div class="donut-legend">
+                  <div class="legend-row"><span class="legend-key"><span class="legend-swatch" style="background:#2867b2;"></span>Active Members</span><strong class="tabular">5 (83.3%)</strong></div>
+                  <div class="legend-row"><span class="legend-key"><span class="legend-swatch" style="background:#123663;"></span>Honorary Members</span><strong class="tabular">1 (16.7%)</strong></div>
+                </div>
+              </div>
+            </section>
+
+            <section class="card">
+              <div class="card-header"><div><h2 class="card-title">Scholar Distribution by Program</h2><p class="card-subtitle">5 Enrolled SIBD Scholars</p></div></div>
+              <div class="hbar-list">
+                <div class="hbar-item"><div class="hbar-head"><span>ATE Scholarship Program (Access to Education)</span><strong>3 (60%)</strong></div><div class="progress-track"><div class="progress-fill" style="width: 60%; background:#2867b2;"></div></div></div>
+                <div class="hbar-item"><div class="hbar-head"><span>Live Your Dream (LYD) Award</span><strong>1 (20%)</strong></div><div class="progress-track"><div class="progress-fill success" style="width: 20%;"></div></div></div>
+                <div class="hbar-item"><div class="hbar-head"><span>Dream It, Be It (DIBI)</span><strong>1 (20%)</strong></div><div class="progress-track"><div class="progress-fill warn" style="width: 20%;"></div></div></div>
+              </div>
+            </section>
+          </div>
+
+          <div class="grid-2">
+            <section class="card">
+              <div class="card-header"><div><h2 class="card-title">Scholarship Application Status</h2><p class="card-subtitle">Current cycle tracking across 3 applications</p></div></div>
+              <div class="hbar-list">
+                <div class="hbar-item"><div class="hbar-head"><span>Approved</span><strong>1</strong></div><div class="progress-track"><div class="progress-fill success" style="width: 34%;"></div></div></div>
+                <div class="hbar-item"><div class="hbar-head"><span>Forwarded to President</span><strong>1</strong></div><div class="progress-track"><div class="progress-fill" style="width: 33%; background:#2867b2;"></div></div></div>
+                <div class="hbar-item"><div class="hbar-head"><span>Under ATE Chair Review</span><strong>1</strong></div><div class="progress-track"><div class="progress-fill warn" style="width: 33%;"></div></div></div>
+              </div>
+            </section>
+
+            <section class="card">
+              <div class="card-header"><div><h2 class="card-title">Academic Performance Overview</h2><p class="card-subtitle">Semester GWA standing across 5 scholars</p></div></div>
+              <div class="bar-chart" aria-label="Academic standing chart">
+                <div class="bar-col"><span class="bar-val">2</span><div class="bar-rect" style="height: 80%; background: #15803d;"></div></div>
+                <div class="bar-col"><span class="bar-val">2</span><div class="bar-rect" style="height: 80%; background: #2867b2;"></div></div>
+                <div class="bar-col"><span class="bar-val">1</span><div class="bar-rect" style="height: 40%; background: #b45309;"></div></div>
+              </div>
+              <div class="bar-labels-row"><span>Dean's List (2)</span><span>Good Standing (2)</span><span>Needs Assistance (1)</span></div>
+            </section>
+          </div>
+
+          <div class="grid-2">
+            <section class="card">
+              <div class="card-header"><div><h2 class="card-title">Recent Announcements</h2></div><a href="announcements.html" class="card-link">Manage &rarr;</a></div>
+              <div class="item-list">
+                <div class="item-row"><div class="item-body"><span class="item-title">SIBD Annual Founders Day &amp; Scholarship Recognition Gala</span><span class="meta-line">Both (Scholars &amp; Members) · 2026-12-05</span></div><span class="status-tag status-info">Both</span></div>
+                <div class="item-row"><div class="item-body"><span class="item-title">Q1 Executive Board &amp; General Assembly Agenda</span><span class="meta-line">Members Only · 2026-12-03</span></div><span class="status-tag status-neutral">Members Only</span></div>
+                <div class="item-row"><div class="item-body"><span class="item-title">2nd Semester Grade Slip &amp; COR Submission Deadline</span><span class="meta-line">Scholars Only · 2026-12-01</span></div><span class="status-tag status-success">Scholars Only</span></div>
+              </div>
+            </section>
+
+            <section class="card">
+              <div class="card-header"><div><h2 class="card-title">Upcoming &amp; Completed Activities</h2></div><a href="reports.html" class="card-link">Attendance Analytics &rarr;</a></div>
+              <div class="item-list">
+                <div class="item-row"><div class="item-body"><span class="item-title">SIBD Monthly General Assembly &amp; Leadership Forum</span><span class="meta-line">2027-01-18 · 10:00 AM · SIBD Civic Hall</span></div><span class="status-tag status-info">Upcoming</span></div>
+                <div class="item-row"><div class="item-body"><span class="item-title">ATE Scholars Mentorship &amp; Career Readiness Circle</span><span class="meta-line">2027-01-25 · 02:00 PM · Batangas City Library</span></div><span class="status-tag status-info">Upcoming</span></div>
+                <div class="item-row"><div class="item-body"><span class="item-title">Coastal Community Reading &amp; Health Outreach</span><span class="meta-line">2026-11-14 · Brgy. Sta. Clara Covered Court</span></div><span class="status-tag status-neutral">Completed</span></div>
+              </div>
+            </section>
+          </div>
+        </main>
+      </div>
+    </div>
+
+    <div id="modal-final-decision" class="modal-overlay">
+      <a href="#" class="modal-backdrop-close"></a>
+      <div class="modal-dialog">
+        <div class="modal-head"><div><h2>Final Scholarship Decision · Danica Rose Macatangay</h2><span class="card-subtitle">Live Your Dream (LYD) Award · Forwarded by ATE Chairperson</span></div><a href="#" class="modal-close">&times;</a></div>
+        <dl class="kv-list" style="margin-bottom: 14px;">
+          <div class="kv-item"><dt>Applicant</dt><dd>Danica Rose Macatangay (SIBD-S-2025-04)</dd></div>
+          <div class="kv-item"><dt>School &amp; Course</dt><dd>TESDA Batangas · Cookery &amp; Pastry NC II</dd></div>
+          <div class="kv-item"><dt>ATE Chair Note</dt><dd>Recommended for Approval · 100% outreach attendance</dd></div>
+          <div class="kv-item"><dt>Current Stage</dt><dd><span class="status-tag status-info">Forwarded to President</span></dd></div>
+        </dl>
+        <form action="#decision-saved" method="get" class="form-grid" style="border-top: 1px solid var(--border); padding-top: 14px;">
+          <div class="form-group full">
+            <label class="form-label">President Final Decision</label>
+            <select class="form-select">
+              <option>Approve Scholarship Application</option>
+              <option>Reject Scholarship Application</option>
+              <option>Return for Further Review</option>
+            </select>
+          </div>
+          <div class="form-group full"><label class="form-label">Official Presidential Remarks</label><textarea class="form-textarea">Approved for full LYD entrepreneurial grant disbursement.</textarea></div>
+          <div class="form-group full form-actions"><a href="#" class="btn btn-secondary">Cancel</a><button type="submit" class="btn btn-primary">Confirm Decision</button></div>
+        </form>
+      </div>
+    </div>
+
+    <div id="modal-inspect-report" class="modal-overlay">
+      <a href="#" class="modal-backdrop-close"></a>
+      <div class="modal-dialog">
+        <div class="modal-head"><div><h2>Inspect Officer Report</h2><span class="card-subtitle">Submitted for Presidential Acknowledgment</span></div><a href="#" class="modal-close">&times;</a></div>
+        <div class="export-actions" style="margin-bottom: 14px;">
+          <a href="#export-ok" class="btn btn-secondary btn-sm">Export PDF</a>
+          <a href="#export-ok" class="btn btn-excel btn-sm">Export Excel</a>
+        </div>
+        <form action="#reviewed-ok" method="get" class="form-grid">
+          <div class="form-group full"><label class="form-label">President Remarks / Acknowledgment</label><textarea class="form-textarea" placeholder="Add executive remarks for the submitting officer..."></textarea></div>
+          <div class="form-group full form-actions"><a href="#" class="btn btn-secondary">Close</a><button type="submit" class="btn btn-primary">Mark as Reviewed</button></div>
+        </form>
+      </div>
+    </div>
+
+    <div id="decision-saved" class="modal-overlay"><a href="#" class="modal-backdrop-close"></a><div class="modal-dialog"><div class="modal-head"><h2>Final Decision Recorded</h2><a href="#" class="modal-close">&times;</a></div><p class="item-desc">Your official scholarship decision has been logged in the audit trail and sent to the ATE Chair and scholar.</p><div class="form-actions" style="margin-top: 16px;"><a href="#" class="btn btn-primary">Done</a></div></div></div>
+    <div id="reviewed-ok" class="modal-overlay"><a href="#" class="modal-backdrop-close"></a><div class="modal-dialog"><div class="modal-head"><h2>Report Marked as Reviewed</h2><a href="#" class="modal-close">&times;</a></div><p class="item-desc">Your acknowledgment has been recorded and delivered to the submitting officer.</p><div class="form-actions" style="margin-top: 16px;"><a href="#" class="btn btn-primary">Done</a></div></div></div>
+    <div id="export-ok" class="modal-overlay"><a href="#" class="modal-backdrop-close"></a><div class="modal-dialog"><div class="modal-head"><h2>Export Prepared</h2><a href="#" class="modal-close">&times;</a></div><p class="item-desc">The formatted executive report export is ready.</p><div class="form-actions" style="margin-top: 16px;"><a href="#" class="btn btn-primary">Done</a></div></div></div>
+  </body>
+</html>

@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Scholarship — Scholar Portal | Soroptimized</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/scholar.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <input type="checkbox" id="sidebar-toggle" class="sidebar-toggle-input" aria-label="Toggle navigation menu" />
+      <label for="sidebar-toggle" class="sidebar-backdrop" aria-hidden="true"></label>
+
+      <aside class="sidebar" aria-label="Scholar Navigation">
+        <div class="sidebar-brand">
+          <div class="brand-mark"><img src="/assets/aistudio/sorop_logo_e7414180.png" alt="Soroptimized Logo" class="brand-logo-img" /></div>
+          <div class="brand-text"><span class="brand-title">Soroptimized</span><span class="brand-sub">Scholar Portal</span></div>
+          <label for="sidebar-toggle" class="sidebar-close-btn" aria-label="Close navigation">&times;</label>
+        </div>
+        <nav class="sidebar-nav">
+          <a href="dashboard.html" class="nav-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="9"/><rect x="14" y="3" width="7" height="5"/><rect x="14" y="12" width="7" height="9"/><rect x="3" y="16" width="7" height="5"/></svg><span>Dashboard</span></a>
+          <a href="profile.html" class="nav-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span>My Profile</span></a>
+          <a href="scholarship.html" class="nav-link active"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg><span>My Scholarship</span></a>
+          <a href="academic-progress.html" class="nav-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg><span>Academic Progress</span></a>
+          <a href="activities.html" class="nav-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg><span>Activities</span></a>
+          <a href="attendance.html" class="nav-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 11 12 14 22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg><span>Attendance</span></a>
+          <a href="announcements.html" class="nav-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l18-5v12L3 13v-2z"/><path d="M11.6 16.8a3 3 0 1 1-5.8-1.6"/></svg><span>Announcements</span></a>
+          <a href="notifications.html" class="nav-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg><span>Notifications</span><span class="nav-count">2</span></a>
+          <a href="settings.html" class="nav-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg><span>Settings</span></a>
+        </nav>
+        <div class="sidebar-footer">
+          <div class="sidebar-user">
+            <div class="sidebar-avatar-initials">AJ</div>
+            <div class="sidebar-user-meta"><div class="sidebar-user-name">Alyssa Joy Manalo</div><div class="sidebar-user-role">Scholar · SIBD-S-2024-01</div></div>
+          </div>
+          <a href="../index.html" class="logout-link">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/></svg>
+            <span>Logout</span>
+          </a>
+        </div>
+      </aside>
+
+      <div class="main-workspace">
+        <header class="topbar">
+          <div class="topbar-left">
+            <label for="sidebar-toggle" class="mobile-menu-btn" aria-label="Open menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg></label>
+            <div class="breadcrumb-group">
+              <div class="breadcrumb"><a href="dashboard.html">Scholar Portal</a><span>/</span><span>My Scholarship</span></div>
+              <div class="topbar-title">My Scholarship</div>
+            </div>
+          </div>
+          <div class="topbar-right">
+            <details class="notif-dropdown">
+              <summary aria-label="Notifications"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg><span class="notif-badge-num">2</span></summary>
+              <div class="notif-panel"><div class="notif-panel-head"><span>Notifications</span><a href="notifications.html">View all</a></div><div class="notif-panel-list"><div class="notif-panel-item unread"><span class="notif-panel-title">Scholarship Renewal Window Open</span><span class="notif-panel-meta">2026-12-03</span></div></div></div>
+            </details>
+            <a href="profile.html" class="topbar-profile">
+              <div class="topbar-avatar-initials">AJ</div>
+              <div class="topbar-user-info"><span class="topbar-user-name">Alyssa Joy Manalo</span><span class="topbar-user-role">Scholar</span></div>
+            </a>
+          </div>
+        </header>
+
+        <main class="content">
+          <div class="page-header">
+            <div class="page-heading">
+              <h1>My Scholarship</h1>
+            </div>
+            <div class="page-actions">
+              <a href="#modal-renewal" class="btn btn-primary">Submit Renewal</a>
+              <a href="#modal-new-app" class="btn btn-secondary">New Application</a>
+            </div>
+          </div>
+
+          <section class="welcome-banner">
+            <div>
+              <div class="welcome-kicker">ATE · Active Scholarship Program</div>
+              <h2>ATE Scholarship Program (Access to Education)</h2>
+              <p>Tertiary financial grant supporting deserving young women in Batangas pursuing degree programs. Grant Benefit: PHP 15,000 per semester.</p>
+            </div>
+            <div class="welcome-status-pill">
+              <span>Current Term</span>
+              <strong>AY 2026–2027 · 2nd Sem</strong>
+            </div>
+          </section>
+
+          <section class="card">
+            <div class="card-header">
+              <div>
+                <h2 class="card-title">Program Requirements &amp; Renewal Document Uploads</h2>
+                <p class="card-subtitle">Upload all required scholarship documents below (COR, Grade Slip, School ID, Financial Need Proof, and Signed Renewal Agreement).</p>
+              </div>
+              <span class="status-tag status-info">2 of 5 Uploaded</span>
+            </div>
+
+            <div class="item-list">
+              <div class="item-row">
+                <div class="item-body">
+                  <div class="meta-line">
+                    <span class="item-title">Certificate of Registration (COR)</span>
+                    <span class="status-tag status-success">Submitted for Renewal</span>
+                  </div>
+                  <p class="item-desc mono">COR_2ndSem_2026_Manalo.pdf · Uploaded 2026-11-29</p>
+                </div>
+                <div class="table-actions">
+                  <a href="#modal-doc-preview" class="btn btn-secondary btn-sm">View File</a>
+                  <label class="btn btn-secondary btn-sm" style="cursor: pointer;">Replace File<input type="file" style="display: none;" /></label>
+                </div>
+              </div>
+
+              <div class="item-row">
+                <div class="item-body">
+                  <div class="meta-line">
+                    <span class="item-title">Official Grade Slip / Transcript</span>
+                    <span class="status-tag status-success">Submitted for Renewal</span>
+                  </div>
+                  <p class="item-desc mono">BSU_Grades_1stSem_2026.pdf · Uploaded 2026-11-29</p>
+                </div>
+                <div class="table-actions">
+                  <a href="#modal-doc-preview" class="btn btn-secondary btn-sm">View File</a>
+                  <label class="btn btn-secondary btn-sm" style="cursor: pointer;">Replace File<input type="file" style="display: none;" /></label>
+                </div>
+              </div>
+
+              <div class="item-row">
+                <div class="item-body">
+                  <div class="meta-line">
+                    <span class="item-title">School ID Copy</span>
+                    <span class="status-tag status-warn">Required</span>
+                  </div>
+                  <p class="item-desc">Accepted formats: PDF, JPG, PNG, or WEBP (Max 5 MB)</p>
+                </div>
+                <label class="btn btn-primary btn-sm" style="cursor: pointer;">Upload File<input type="file" style="display: none;" /></label>
+              </div>
+
+              <div class="item-row">
+                <div class="item-body">
+                  <div class="meta-line">
+                    <span class="item-title">Barangay Indigency / Financial Need Proof</span>
+                    <span class="status-tag status-warn">Required</span>
+                  </div>
+                  <p class="item-desc">Accepted formats: PDF, JPG, PNG, or WEBP (Max 5 MB)</p>
+                </div>
+                <label class="btn btn-primary btn-sm" style="cursor: pointer;">Upload File<input type="file" style="display: none;" /></label>
+              </div>
+
+              <div class="item-row">
+                <div class="item-body">
+                  <div class="meta-line">
+                    <span class="item-title">Signed Scholar Renewal Agreement</span>
+                    <span class="status-tag status-warn">Required</span>
+                  </div>
+                  <p class="item-desc">Accepted formats: PDF, JPG, PNG, or WEBP (Max 5 MB)</p>
+                </div>
+                <label class="btn btn-primary btn-sm" style="cursor: pointer;">Upload File<input type="file" style="display: none;" /></label>
+              </div>
+            </div>
+
+            <div class="form-actions" style="border-top: 1px solid var(--border); margin-top: 16px; padding-top: 16px; justify-content: space-between; flex-wrap: wrap;">
+              <span class="form-hint">Ready to send your uploaded requirements to the ATE Chair for scholarship renewal evaluation?</span>
+              <a href="#modal-eval-sent" class="btn btn-primary">Request Renewal Evaluation &amp; Submit Uploaded Documents</a>
+            </div>
+          </section>
+
+          <section class="card">
+            <div class="card-header">
+              <div>
+                <h2 class="card-title">My Applications, Renewals, Review Progress &amp; Documents</h2>
+                <p class="card-subtitle">Complete multi-stage application pipeline (Submitted · Under ATE Chair Review · Forwarded to President · Approved / Rejected / Returned for Further Review)</p>
+              </div>
+            </div>
+
+            <div class="item-list" style="gap: 18px;">
+              <div class="card" style="padding: 16px 18px;">
+                <div class="meta-line" style="justify-content: space-between;">
+                  <strong style="color: var(--ink-900); font-size: 0.95rem;">2nd Semester AY 2026–2027 Renewal Application (APP-2026-019)</strong>
+                  <span class="status-tag status-info">Forwarded to President</span>
+                </div>
+                <p class="item-desc" style="margin-top: 4px;">Submitted Dec 02, 2026 · ATE Chair Recommendation: Recommended for Approval</p>
+                <div class="stage-track">
+                  <div class="stage-step done"><span class="stage-step-num">STAGE 1</span><span class="stage-step-name">Submitted</span><span class="stage-step-date">2026-12-02</span></div>
+                  <div class="stage-step done"><span class="stage-step-num">STAGE 2</span><span class="stage-step-name">Under ATE Chair Review</span><span class="stage-step-date">2026-12-04 · Verified</span></div>
+                  <div class="stage-step current"><span class="stage-step-num">STAGE 3</span><span class="stage-step-name">Forwarded to President</span><span class="stage-step-date">2026-12-05 · Pending Final Sign-off</span></div>
+                  <div class="stage-step"><span class="stage-step-num">STAGE 4</span><span class="stage-step-name">Final Decision</span><span class="stage-step-date">Approved / Rejected / Returned</span></div>
+                </div>
+              </div>
+
+              <div class="card" style="padding: 16px 18px;">
+                <div class="meta-line" style="justify-content: space-between;">
+                  <strong style="color: var(--ink-900); font-size: 0.95rem;">1st Semester AY 2026–2027 Renewal Application (APP-2026-004)</strong>
+                  <span class="status-tag status-success">Approved</span>
+                </div>
+                <p class="item-desc" style="margin-top: 4px;">President Comment: "Approved for full 2026–2027 ATE stipend release."</p>
+                <div class="stage-track">
+                  <div class="stage-step done"><span class="stage-step-num">STAGE 1</span><span class="stage-step-name">Submitted</span><span class="stage-step-date">2026-07-12</span></div>
+                  <div class="stage-step done"><span class="stage-step-num">STAGE 2</span><span class="stage-step-name">Under ATE Chair Review</span><span class="stage-step-date">2026-07-15</span></div>
+                  <div class="stage-step done"><span class="stage-step-num">STAGE 3</span><span class="stage-step-name">Forwarded to President</span><span class="stage-step-date">2026-07-17</span></div>
+                  <div class="stage-step done"><span class="stage-step-num">STAGE 4</span><span class="stage-step-name">Approved</span><span class="stage-step-date">2026-07-20</span></div>
+                </div>
+              </div>
+
+              <div class="card" style="padding: 16px 18px;">
+                <div class="meta-line" style="justify-content: space-between;">
+                  <strong style="color: var(--ink-900); font-size: 0.95rem;">Summer Term Book Allowance Request (APP-2026-002)</strong>
+                  <span class="status-tag status-warn">Returned for Further Review</span>
+                </div>
+                <p class="item-desc" style="margin-top: 4px;">Additional Document Requirement: Please attach itemized bookstore official receipt before re-evaluation.</p>
+                <div class="stage-track">
+                  <div class="stage-step done"><span class="stage-step-num">STAGE 1</span><span class="stage-step-name">Submitted</span><span class="stage-step-date">2026-05-03</span></div>
+                  <div class="stage-step done"><span class="stage-step-num">STAGE 2</span><span class="stage-step-name">Under ATE Chair Review</span><span class="stage-step-date">2026-05-05</span></div>
+                  <div class="stage-step done"><span class="stage-step-num">STAGE 3</span><span class="stage-step-name">Forwarded to President</span><span class="stage-step-date">2026-05-07</span></div>
+                  <div class="stage-step returned"><span class="stage-step-num">STAGE 4</span><span class="stage-step-name">Returned for Further Review</span><span class="stage-step-date">Needs Receipt Upload</span></div>
+                </div>
+              </div>
+            </div>
+          </section>
+        </main>
+      </div>
+    </div>
+
+    <div id="modal-renewal" class="modal-overlay">
+      <a href="#" class="modal-backdrop-close"></a>
+      <div class="modal-dialog">
+        <div class="modal-head"><h2>Submit Scholarship Renewal</h2><a href="#" class="modal-close">&times;</a></div>
+        <form action="#modal-eval-sent" method="get" class="form-grid">
+          <div class="form-group full"><label class="form-label">Program</label><input type="text" class="form-input" value="ATE Scholarship Program (Access to Education)" readonly /></div>
+          <div class="form-group"><label class="form-label">Academic Term</label><select class="form-select"><option>2nd Semester AY 2026–2027</option><option>1st Semester AY 2027–2028</option></select></div>
+          <div class="form-group"><label class="form-label">Latest GWA</label><input type="text" class="form-input tabular" value="1.38" /></div>
+          <div class="form-group full"><label class="form-label">Certificate of Registration (COR)</label><input type="file" class="form-input" /></div>
+          <div class="form-group full"><label class="form-label">Official Grade Slip</label><input type="file" class="form-input" /></div>
+          <div class="form-group full form-actions"><a href="#" class="btn btn-secondary">Cancel</a><button type="submit" class="btn btn-primary">Submit Renewal Application</button></div>
+        </form>
+      </div>
+    </div>
+
+    <div id="modal-new-app" class="modal-overlay">
+      <a href="#" class="modal-backdrop-close"></a>
+      <div class="modal-dialog">
+        <div class="modal-head"><h2>New Scholarship Program Application</h2><a href="#" class="modal-close">&times;</a></div>
+        <form action="#modal-eval-sent" method="get" class="form-grid">
+          <div class="form-group full"><label class="form-label">Select Program</label><select class="form-select"><option>ATE Scholarship Program (Access to Education)</option><option>Live Your Dream Award (LYD)</option><option>Dream It, Be It Career Support Grant (DIBI)</option></select></div>
+          <div class="form-group full"><label class="form-label">Statement of Purpose &amp; Need</label><textarea class="form-textarea" placeholder="Briefly describe your academic goals and financial need..."></textarea></div>
+          <div class="form-group full"><label class="form-label">Supporting Documents</label><input type="file" class="form-input" multiple /></div>
+          <div class="form-group full form-actions"><a href="#" class="btn btn-secondary">Cancel</a><button type="submit" class="btn btn-primary">Submit Application</button></div>
+        </form>
+      </div>
+    </div>
+
+    <div id="modal-doc-preview" class="modal-overlay"><a href="#" class="modal-backdrop-close"></a><div class="modal-dialog"><div class="modal-head"><h2>Document Preview</h2><a href="#" class="modal-close">&times;</a></div><p class="item-desc"><strong>COR_2ndSem_2026_Manalo.pdf</strong> — Certified Enrollment Record for Batangas State University (21 units enrolled, AY 2026–2027). Status: Submitted for Renewal.</p><div class="form-actions" style="margin-top: 16px;"><a href="#" class="btn btn-primary">Close</a></div></div></div>
+    <div id="modal-eval-sent" class="modal-overlay"><a href="#" class="modal-backdrop-close"></a><div class="modal-dialog"><div class="modal-head"><h2>Renewal Packet Submitted</h2><a href="#" class="modal-close">&times;</a></div><p class="item-desc">Your uploaded documents and application have been submitted to the ATE Chair for review.</p><div class="form-actions" style="margin-top: 16px;"><a href="#" class="btn btn-primary">Done</a></div></div></div>
+  </body>
+</html>

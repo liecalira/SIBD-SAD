@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Scholars Profile — ATE Chair | Soroptimized</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/ate-chair.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <input type="checkbox" id="sidebar-toggle" class="sidebar-toggle-input" aria-label="Toggle navigation menu" />
+      <label for="sidebar-toggle" class="sidebar-backdrop" aria-hidden="true"></label>
+      <aside class="sidebar" aria-label="ATE Chair Navigation">
+        <div class="sidebar-brand">
+          <div class="brand-mark"><img src="/assets/aistudio/sorop_logo_e7414180.png" alt="Soroptimized Logo" class="brand-logo-img" /></div>
+          <div class="brand-text"><span class="brand-title">Soroptimized</span><span class="brand-sub">ATE Chair · Scholarship Admin</span></div>
+          <label for="sidebar-toggle" class="sidebar-close-btn" aria-label="Close navigation">&times;</label>
+        </div>
+        <nav class="sidebar-nav">
+          <a href="dashboard.html" class="nav-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="9"/><rect x="14" y="3" width="7" height="5"/><rect x="14" y="12" width="7" height="9"/><rect x="3" y="16" width="7" height="5"/></svg><span>Dashboard</span></a>
+          <a href="scholars.html" class="nav-link active"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg><span>Scholars Profile</span></a>
+          <a href="attendance.html" class="nav-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 11 12 14 22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg><span>Scholars Attendance</span></a>
+          <a href="monitoring.html" class="nav-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg><span>Scholars Monitoring</span></a>
+          <a href="applications.html" class="nav-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg><span>Scholarship Applications</span><span class="nav-count">1</span></a>
+          <a href="announcements.html" class="nav-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l18-5v12L3 13v-2z"/><path d="M11.6 16.8a3 3 0 1 1-5.8-1.6"/></svg><span>Scholar Announcements</span></a>
+          <a href="recommendations.html" class="nav-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg><span>Recommendation History</span></a>
+          <a href="notifications.html" class="nav-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg><span>Notifications</span><span class="nav-count">2</span></a>
+          <a href="settings.html" class="nav-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg><span>Settings</span></a>
+        </nav>
+        <div class="sidebar-footer">
+          <div class="sidebar-user"><div class="sidebar-avatar-initials">CM</div><div class="sidebar-user-meta"><div class="sidebar-user-name">ATE Chairperson</div><div class="sidebar-user-role">ATE Chair · SIBD</div></div></div>
+          <a href="../index.html" class="logout-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/></svg><span>Logout</span></a>
+        </div>
+      </aside>
+
+      <div class="main-workspace">
+        <header class="topbar">
+          <div class="topbar-left">
+            <label for="sidebar-toggle" class="mobile-menu-btn" aria-label="Open menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg></label>
+            <div class="breadcrumb-group"><div class="breadcrumb"><a href="dashboard.html">ATE Chair</a><span>/</span><span>Scholars Profile</span></div><div class="topbar-title">Scholars Profile</div></div>
+          </div>
+          <div class="topbar-right">
+            <a href="settings.html" class="topbar-profile"><div class="topbar-avatar-initials">CM</div><div class="topbar-user-info"><span class="topbar-user-name">ATE Chairperson</span><span class="topbar-user-role">ATE Chair</span></div></a>
+          </div>
+        </header>
+
+        <main class="content">
+          <section class="ate-header-card">
+            <h1>Scholars Profile</h1>
+            <div class="ate-header-actions">
+              <a href="#modal-add-scholar" class="btn btn-primary">+ Add Scholar</a>
+            </div>
+          </section>
+
+          <section class="card">
+            <div class="filter-bar">
+              <div class="search-field">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+                <input type="search" placeholder="Search scholars by name, school..." aria-label="Search scholars" />
+              </div>
+              <select class="filter-select" aria-label="Filter by status">
+                <option>All Statuses</option>
+                <option>Active</option>
+                <option>Pending Renewal</option>
+              </select>
+            </div>
+
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead>
+                  <tr><th>Scholar</th><th>School &amp; Program</th><th>Academic Standing</th><th>Scholarship Status</th><th>Actions</th></tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td><span class="cell-primary">Alyssa Joy Manalo</span><span class="cell-sub mono">SIBD-S-2024-01</span></td>
+                    <td><span class="cell-primary">Batangas State University</span><span class="cell-sub">BS Civil Engineering (3rd Year) · ATE</span></td>
+                    <td><span class="status-tag status-success">Dean's List</span></td>
+                    <td><span class="status-tag status-success">Active</span></td>
+                    <td><div class="table-actions"><a href="#modal-view-scholar" class="btn btn-secondary btn-sm">View</a><a href="#modal-edit-scholar" class="btn btn-secondary btn-sm">Edit</a></div></td>
+                  </tr>
+                  <tr>
+                    <td><span class="cell-primary">Bea Katrina Magboo</span><span class="cell-sub mono">SIBD-S-2024-02</span></td>
+                    <td><span class="cell-primary">University of Batangas</span><span class="cell-sub">BS Nursing (4th Year) · ATE</span></td>
+                    <td><span class="status-tag status-info">Good Standing</span></td>
+                    <td><span class="status-tag status-success">Active</span></td>
+                    <td><div class="table-actions"><a href="#modal-view-scholar" class="btn btn-secondary btn-sm">View</a><a href="#modal-edit-scholar" class="btn btn-secondary btn-sm">Edit</a></div></td>
+                  </tr>
+                  <tr>
+                    <td><span class="cell-primary">Camille Anne Plata</span><span class="cell-sub mono">SIBD-S-2025-03</span></td>
+                    <td><span class="cell-primary">Lyceum of the Philippines University - Batangas</span><span class="cell-sub">BS Accountancy (2nd Year) · ATE</span></td>
+                    <td><span class="status-tag status-success">Dean's List</span></td>
+                    <td><span class="status-tag status-success">Active</span></td>
+                    <td><div class="table-actions"><a href="#modal-view-scholar" class="btn btn-secondary btn-sm">View</a><a href="#modal-edit-scholar" class="btn btn-secondary btn-sm">Edit</a></div></td>
+                  </tr>
+                  <tr>
+                    <td><span class="cell-primary">Danica Rose Macatangay</span><span class="cell-sub mono">SIBD-S-2025-04</span></td>
+                    <td><span class="cell-primary">TESDA Batangas Provincial Training Center</span><span class="cell-sub">Cookery &amp; Pastry Entrepreneurship · LYD</span></td>
+                    <td><span class="status-tag status-info">Good Standing</span></td>
+                    <td><span class="status-tag status-success">Active</span></td>
+                    <td><div class="table-actions"><a href="#modal-view-scholar" class="btn btn-secondary btn-sm">View</a><a href="#modal-edit-scholar" class="btn btn-secondary btn-sm">Edit</a></div></td>
+                  </tr>
+                  <tr>
+                    <td><span class="cell-primary">Erika Mae Torres</span><span class="cell-sub mono">SIBD-S-2025-05</span></td>
+                    <td><span class="cell-primary">Batangas National High School</span><span class="cell-sub">STEM Strand (Grade 12) · DIBI</span></td>
+                    <td><span class="status-tag status-warn">Probation</span></td>
+                    <td><span class="status-tag status-warn">Pending Renewal</span></td>
+                    <td><div class="table-actions"><a href="#modal-view-scholar" class="btn btn-secondary btn-sm">View</a><a href="#modal-edit-scholar" class="btn btn-secondary btn-sm">Edit</a></div></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+        </main>
+      </div>
+    </div>
+
+    <div id="modal-view-scholar" class="modal-overlay">
+      <a href="#" class="modal-backdrop-close"></a>
+      <div class="modal-dialog">
+        <div class="modal-head"><h2>Scholar Profile — Alyssa Joy Manalo</h2><a href="#" class="modal-close">&times;</a></div>
+        <dl class="kv-list">
+          <div class="kv-item"><dt>Scholar ID</dt><dd class="mono">SIBD-S-2024-01</dd></div>
+          <div class="kv-item"><dt>School</dt><dd>Batangas State University</dd></div>
+          <div class="kv-item"><dt>Course / Year Level</dt><dd>BS Civil Engineering · 3rd Year</dd></div>
+          <div class="kv-item"><dt>Assigned Program</dt><dd>ATE Scholarship Program</dd></div>
+          <div class="kv-item"><dt>Email</dt><dd>alyssa.manalo@scholar.sibd.org.ph</dd></div>
+          <div class="kv-item"><dt>Phone</dt><dd>+63 927 412 8801</dd></div>
+          <div class="kv-item"><dt>Academic Standing</dt><dd>Dean's List (GWA 1.38)</dd></div>
+          <div class="kv-item"><dt>Scholarship Status</dt><dd>Active</dd></div>
+        </dl>
+        <div class="form-actions" style="margin-top: 16px;"><a href="#modal-edit-scholar" class="btn btn-secondary">Edit Scholar</a><a href="#" class="btn btn-primary">Close</a></div>
+      </div>
+    </div>
+
+    <div id="modal-add-scholar" class="modal-overlay">
+      <a href="#" class="modal-backdrop-close"></a>
+      <div class="modal-dialog">
+        <div class="modal-head"><h2>Add New Scholar Profile</h2><a href="#" class="modal-close">&times;</a></div>
+        <form action="#scholar-ok" method="get" class="form-grid">
+          <div class="form-group"><label class="form-label">Full Name</label><input type="text" class="form-input" placeholder="e.g., Patricia Mae Ilagan" /></div>
+          <div class="form-group"><label class="form-label">Email</label><input type="email" class="form-input" placeholder="scholar@scholar.sibd.org.ph" /></div>
+          <div class="form-group"><label class="form-label">School / University</label><input type="text" class="form-input" placeholder="Batangas State University" /></div>
+          <div class="form-group"><label class="form-label">Course / Strand</label><input type="text" class="form-input" placeholder="BS Civil Engineering" /></div>
+          <div class="form-group"><label class="form-label">Year Level</label><select class="form-select"><option>1st Year</option><option>2nd Year</option><option>3rd Year</option><option>4th Year</option><option>Grade 12</option></select></div>
+          <div class="form-group"><label class="form-label">Assigned Program</label><select class="form-select"><option>ATE Scholarship Program (Access to Education)</option><option>Live Your Dream (LYD) Award</option><option>Dream It, Be It (DIBI) Career Support</option></select></div>
+          <div class="form-group full form-actions"><a href="#" class="btn btn-secondary">Cancel</a><button type="submit" class="btn btn-primary">Save Scholar</button></div>
+        </form>
+      </div>
+    </div>
+
+    <div id="modal-edit-scholar" class="modal-overlay">
+      <a href="#" class="modal-backdrop-close"></a>
+      <div class="modal-dialog">
+        <div class="modal-head"><h2>Update Scholar Profile &amp; Status</h2><a href="#" class="modal-close">&times;</a></div>
+        <form action="#scholar-ok" method="get" class="form-grid">
+          <div class="form-group"><label class="form-label">Full Name</label><input type="text" class="form-input" value="Alyssa Joy Manalo" /></div>
+          <div class="form-group"><label class="form-label">Email</label><input type="email" class="form-input" value="alyssa.manalo@scholar.sibd.org.ph" /></div>
+          <div class="form-group"><label class="form-label">School / Grade</label><input type="text" class="form-input" value="Batangas State University" /></div>
+          <div class="form-group"><label class="form-label">Course / Strand</label><input type="text" class="form-input" value="BS Civil Engineering" /></div>
+          <div class="form-group"><label class="form-label">Year Level</label><select class="form-select"><option>1st Year</option><option>2nd Year</option><option selected>3rd Year</option><option>4th Year</option></select></div>
+          <div class="form-group"><label class="form-label">Academic Status</label><select class="form-select"><option selected>Dean's List</option><option>Good Standing</option><option>Probation</option></select></div>
+          <div class="form-group"><label class="form-label">Scholarship Status</label><select class="form-select"><option selected>Active</option><option>Pending Renewal</option><option>Inactive</option></select></div>
+          <div class="form-group"><label class="form-label">Phone</label><input type="tel" class="form-input" value="+63 927 412 8801" /></div>
+          <div class="form-group full"><label class="form-label">Assigned Program</label><select class="form-select"><option selected>ATE Scholarship Program (Access to Education)</option><option>Live Your Dream (LYD) Award</option><option>Dream It, Be It (DIBI) Career Support</option></select></div>
+          <div class="form-group full form-actions"><a href="#" class="btn btn-secondary">Cancel</a><button type="submit" class="btn btn-primary">Save Scholar</button></div>
+        </form>
+      </div>
+    </div>
+
+    <div id="scholar-ok" class="modal-overlay"><a href="#" class="modal-backdrop-close"></a><div class="modal-dialog"><div class="modal-head"><h2>Scholar Record Saved</h2><a href="#" class="modal-close">&times;</a></div><p class="item-desc">The scholar profile and status have been updated in this prototype view.</p><div class="form-actions" style="margin-top: 16px;"><a href="#" class="btn btn-primary">Done</a></div></div></div>
+  </body>
+</html>
