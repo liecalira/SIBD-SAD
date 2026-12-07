@@ -1,0 +1,320 @@
+/* ATE Chair Portal Styles — Clean White Card, Navy Heading & Royal Blue Accent System */
+:root {
+  --role-accent: #123663;
+  --ate-navy: #123663;
+  --ate-blue: #2867b2;
+  --ate-blue-hover: #1e5496;
+  --ate-ice-bg: #f4f8fe;
+  --ate-ice-bd: #d4e4f7;
+  --ate-slot-bg: #e3effc;
+  --ate-slot-bd: #bfd8f8;
+}
+
+/* Primary Action & Heading Alignment */
+.btn-primary {
+  background-color: var(--ate-blue);
+  border-color: var(--ate-blue);
+  box-shadow: 0 2px 8px rgba(40, 103, 178, 0.22);
+}
+
+.btn-primary:hover {
+  background-color: var(--ate-blue-hover);
+  border-color: var(--ate-blue-hover);
+  box-shadow: 0 4px 14px rgba(40, 103, 178, 0.28);
+}
+
+.card-title,
+.page-heading h1,
+.modal-head h2 {
+  color: var(--ate-navy);
+}
+
+.card-link,
+.back-btn-label {
+  color: var(--ate-blue);
+}
+
+/* Clean White Top Header Card (Screenshot Design) */
+.ate-header-card {
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 24px 28px;
+  box-shadow: var(--shadow-card);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.ate-header-card-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.ate-header-kicker {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--ate-blue);
+}
+
+.ate-header-card h1 {
+  font-family: var(--font-display);
+  font-size: 1.45rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: var(--ate-navy);
+  line-height: 1.25;
+}
+
+.ate-header-card p {
+  font-size: 0.89rem;
+  color: var(--ink-500);
+  max-width: 72ch;
+}
+
+.ate-header-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+/* Standalone Segmented Tab Bar Card */
+.css-tabs.ate-tabs {
+  gap: 20px;
+}
+
+.css-tabs.ate-tabs .tab-bar {
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 8px 10px;
+  box-shadow: var(--shadow-card);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.css-tabs.ate-tabs .tab-label {
+  padding: 10px 18px;
+  border-radius: 10px;
+  border-bottom: none;
+  margin-bottom: 0;
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: var(--ate-navy);
+  transition: background-color var(--transition-fast), color var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.css-tabs.ate-tabs .tab-label:hover {
+  background-color: var(--navy-50);
+  color: var(--ate-blue);
+}
+
+.css-tabs.ate-tabs #tab-1:checked ~ .tab-bar label[for="tab-1"],
+.css-tabs.ate-tabs #tab-2:checked ~ .tab-bar label[for="tab-2"] {
+  background-color: var(--ate-blue);
+  color: #ffffff;
+  border-bottom: none;
+  box-shadow: 0 2px 8px rgba(26, 86, 176, 0.22);
+}
+
+/* Event Capacity Poll Cards */
+.ate-event-card {
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 24px 26px;
+  box-shadow: var(--shadow-card);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.ate-event-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.ate-event-title {
+  font-family: var(--font-display);
+  font-size: 1.08rem;
+  font-weight: 700;
+  letter-spacing: -0.015em;
+  color: var(--ate-navy);
+  line-height: 1.3;
+}
+
+.ate-slot-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 5px 12px;
+  border-radius: 8px;
+  background-color: var(--ate-slot-bg);
+  border: 1px solid var(--ate-slot-bd);
+  color: var(--ate-blue);
+  font-size: 0.78rem;
+  font-weight: 700;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+  flex-shrink: 0;
+}
+
+.ate-slot-badge.neutral {
+  background-color: var(--neutral-bg);
+  border-color: var(--neutral-bd);
+  color: var(--neutral-fg);
+}
+
+.ate-event-meta {
+  font-size: 0.83rem;
+  color: var(--ink-500);
+  font-variant-numeric: tabular-nums;
+}
+
+.ate-progress-track {
+  width: 100%;
+  height: 8px;
+  border-radius: 999px;
+  background-color: #ebf1f8;
+  overflow: hidden;
+  margin: 2px 0 4px;
+}
+
+.ate-progress-fill {
+  height: 100%;
+  border-radius: 999px;
+  background-color: var(--ate-blue);
+}
+
+.ate-progress-fill.navy {
+  background-color: var(--ate-navy);
+}
+
+.ate-subbox-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.ate-subbox {
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 14px 16px;
+  background-color: var(--surface);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.ate-subbox-tint {
+  background-color: var(--ate-ice-bg);
+  border-color: var(--ate-ice-bd);
+}
+
+.ate-subbox-label {
+  font-size: 0.83rem;
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.ate-label-green {
+  color: #15803d;
+}
+
+.ate-label-amber {
+  color: #b45309;
+}
+
+.ate-label-slate {
+  color: #334155;
+}
+
+.ate-subbox-text {
+  font-size: 0.82rem;
+  color: var(--ink-600);
+  line-height: 1.55;
+}
+
+.ate-event-foot {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding-top: 12px;
+  margin-top: auto;
+  border-top: 1px solid var(--border);
+  font-size: 0.78rem;
+  color: var(--ink-500);
+}
+
+/* Folder Card Refinements for ATE Chair */
+.folder-icon-badge {
+  background-color: var(--ate-ice-bg);
+  color: var(--ate-blue);
+}
+
+.folder-card:hover {
+  border-color: var(--ate-blue);
+}
+
+.folder-card:hover .folder-icon-badge {
+  background-color: var(--ate-blue);
+  color: #ffffff;
+}
+
+/* Existing Utility Styles */
+.split-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.attendance-pill-select {
+  padding: 6px 10px;
+  border: 1px solid var(--border-strong);
+  border-radius: var(--radius-sm);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  background-color: var(--surface);
+  color: var(--ink-900);
+}
+
+.essay-excerpt {
+  background-color: var(--surface-subtle);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 14px 16px;
+  font-size: 0.875rem;
+  color: var(--ink-700);
+  line-height: 1.6;
+}
+
+.slot-bar-inline {
+  width: 110px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+@media (max-width: 640px) {
+  .ate-header-card,
+  .ate-event-card {
+    padding: 18px;
+  }
+
+  .ate-subbox-grid {
+    grid-template-columns: 1fr;
+  }
+}

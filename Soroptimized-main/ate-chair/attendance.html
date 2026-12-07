@@ -1,0 +1,454 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Scholars Attendance &amp; Activity Polls — ATE Chair | Soroptimized</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/ate-chair.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <input type="checkbox" id="sidebar-toggle" class="sidebar-toggle-input" aria-label="Toggle navigation menu" />
+      <label for="sidebar-toggle" class="sidebar-backdrop" aria-hidden="true"></label>
+      <aside class="sidebar" aria-label="ATE Chair Navigation">
+        <div class="sidebar-brand">
+          <div class="brand-mark"><img src="../assets/aistudio/sorop_logo_e7414180.png" alt="Soroptimized Logo" class="brand-logo-img" /></div>
+          <div class="brand-text"><span class="brand-title">Soroptimized</span><span class="brand-sub">ATE Chair · Scholarship Admin</span></div>
+          <label for="sidebar-toggle" class="sidebar-close-btn" aria-label="Close navigation">&times;</label>
+        </div>
+        <nav class="sidebar-nav">
+          <a href="dashboard.html" class="nav-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="9"/><rect x="14" y="3" width="7" height="5"/><rect x="14" y="12" width="7" height="9"/><rect x="3" y="16" width="7" height="5"/></svg><span>Dashboard</span></a>
+          <a href="scholars.html" class="nav-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg><span>Scholars Profile</span></a>
+          <a href="attendance.html" class="nav-link active"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 11 12 14 22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg><span>Scholars Attendance</span></a>
+          <a href="monitoring.html" class="nav-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg><span>Scholars Monitoring</span></a>
+          <a href="applications.html" class="nav-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg><span>Scholarship Applications</span><span class="nav-count">1</span></a>
+          <a href="announcements.html" class="nav-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l18-5v12L3 13v-2z"/><path d="M11.6 16.8a3 3 0 1 1-5.8-1.6"/></svg><span>Scholar Announcements</span></a>
+          <a href="recommendations.html" class="nav-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg><span>Recommendation History</span></a>
+          <a href="notifications.html" class="nav-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg><span>Notifications</span><span class="nav-count">2</span></a>
+          <a href="settings.html" class="nav-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg><span>Settings</span></a>
+        </nav>
+        <div class="sidebar-footer">
+          <div class="sidebar-user"><div class="sidebar-avatar-initials">AC</div><div class="sidebar-user-meta"><div class="sidebar-user-name">ATE Chairperson</div><div class="sidebar-user-role">ATE Chair · SIBD</div></div></div>
+          <a href="../index.html" class="logout-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/></svg><span>Logout</span></a>
+        </div>
+      </aside>
+
+      <div class="main-workspace">
+        <header class="topbar">
+          <div class="topbar-left">
+            <label for="sidebar-toggle" class="mobile-menu-btn" aria-label="Open menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg></label>
+            <div class="breadcrumb-group"><div class="breadcrumb"><a href="dashboard.html">ATE Chair</a><span>/</span><span>Scholars Attendance</span></div><div class="topbar-title">Scholars Attendance &amp; Activity Polls</div></div>
+          </div>
+          <div class="topbar-right">
+            <a href="settings.html" class="topbar-profile"><div class="topbar-avatar-initials">AC</div><div class="topbar-user-info"><span class="topbar-user-name">ATE Chairperson</span><span class="topbar-user-role">ATE Chair</span></div></a>
+          </div>
+        </header>
+
+        <main class="content">
+          <section class="ate-header-card">
+            <h1>Scholars Attendance &amp; Activity Polls</h1>
+            <div class="ate-header-actions">
+              <a href="#sent-pres" class="btn btn-secondary">Send Report to President</a>
+              <a href="#modal-create-event" class="btn btn-primary">+ Create Scholar Activity</a>
+            </div>
+          </section>
+
+          <div class="css-tabs ate-tabs">
+            <input type="radio" name="att-tabs" id="tab-1" class="tab-radio" />
+            <input type="radio" name="att-tabs" id="tab-2" class="tab-radio" checked />
+            <div class="tab-bar" role="tablist" aria-label="Attendance Views">
+              <label for="tab-1" class="tab-label">Individual Scholar Folders</label>
+              <label for="tab-2" class="tab-label">Events &amp; Capacity Polls</label>
+            </div>
+
+            <div class="tab-panels">
+              <!-- TAB 1: INDIVIDUAL SCHOLAR FOLDERS -->
+              <div class="tab-panel panel-1">
+                <section class="card">
+                  <input type="radio" name="scholar-folder" id="folder-none" class="subview-radio" checked />
+                  <input type="radio" name="scholar-folder" id="folder-1" class="subview-radio" />
+                  <input type="radio" name="scholar-folder" id="folder-2" class="subview-radio" />
+                  <input type="radio" name="scholar-folder" id="folder-3" class="subview-radio" />
+                  <input type="radio" name="scholar-folder" id="folder-4" class="subview-radio" />
+                  <input type="radio" name="scholar-folder" id="folder-5" class="subview-radio" />
+                  <input type="radio" name="scholar-folder" id="folder-6" class="subview-radio" />
+
+                  <div class="folder-directory-view">
+                    <div class="filter-bar">
+                      <div class="search-field">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+                        <input type="search" placeholder="Filter scholar folders..." aria-label="Filter scholar folders" />
+                      </div>
+                    </div>
+
+                    <div class="folder-grid">
+                      <label for="folder-1" class="folder-card">
+                        <div class="folder-card-top">
+                          <div class="folder-card-head">
+                            <div class="folder-icon-badge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg></div>
+                            <div><div class="folder-name">Scholar 1</div><div class="folder-id">SIBD-S-2024-01</div></div>
+                          </div>
+                          <span class="status-tag status-success">Active</span>
+                        </div>
+                        <div class="folder-school">Batangas State University · Open Folder &rarr;</div>
+                        <div class="folder-stats-row"><span>1 Present</span><span>0 Not Attended</span></div>
+                      </label>
+
+                      <label for="folder-2" class="folder-card">
+                        <div class="folder-card-top">
+                          <div class="folder-card-head">
+                            <div class="folder-icon-badge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg></div>
+                            <div><div class="folder-name">Scholar 2</div><div class="folder-id">SIBD-S-2024-02</div></div>
+                          </div>
+                          <span class="status-tag status-success">Active</span>
+                        </div>
+                        <div class="folder-school">University of Batangas · Open Folder &rarr;</div>
+                        <div class="folder-stats-row"><span>1 Present</span><span>0 Not Attended</span></div>
+                      </label>
+
+                      <label for="folder-3" class="folder-card">
+                        <div class="folder-card-top">
+                          <div class="folder-card-head">
+                            <div class="folder-icon-badge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg></div>
+                            <div><div class="folder-name">Scholar 3</div><div class="folder-id">SIBD-S-2025-03</div></div>
+                          </div>
+                          <span class="status-tag status-success">Active</span>
+                        </div>
+                        <div class="folder-school">Lyceum of the Philippines University - Batangas</div>
+                        <div class="folder-stats-row"><span>1 Present</span><span>0 Not Attended</span></div>
+                      </label>
+
+                      <label for="folder-4" class="folder-card">
+                        <div class="folder-card-top">
+                          <div class="folder-card-head">
+                            <div class="folder-icon-badge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg></div>
+                            <div><div class="folder-name">Scholar 4</div><div class="folder-id">SIBD-S-2025-04</div></div>
+                          </div>
+                          <span class="status-tag status-success">Active</span>
+                        </div>
+                        <div class="folder-school">TESDA Batangas Provincial Training Center</div>
+                        <div class="folder-stats-row"><span>1 Present</span><span>0 Not Attended</span></div>
+                      </label>
+
+                      <label for="folder-5" class="folder-card">
+                        <div class="folder-card-top">
+                          <div class="folder-card-head">
+                            <div class="folder-icon-badge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg></div>
+                            <div><div class="folder-name">Scholar 5</div><div class="folder-id">SIBD-S-2025-05</div></div>
+                          </div>
+                          <span class="status-tag status-warn">Pending Renewal</span>
+                        </div>
+                        <div class="folder-school">Batangas National High School</div>
+                        <div class="folder-stats-row"><span>0 Present</span><span>1 Not Attended</span></div>
+                      </label>
+
+                      <label for="folder-6" class="folder-card">
+                        <div class="folder-card-top">
+                          <div class="folder-card-head">
+                            <div class="folder-icon-badge" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg></div>
+                            <div><div class="folder-name">Scholar 6</div><div class="folder-id">SIBD-S-2025-06</div></div>
+                          </div>
+                          <span class="status-tag status-success">Active</span>
+                        </div>
+                        <div class="folder-school">De La Salle Lipa</div>
+                        <div class="folder-stats-row"><span>1 Present</span><span>0 Not Attended</span></div>
+                      </label>
+                    </div>
+                  </div>
+
+                  <!-- FOLDER 1 DETAIL: ALYSSA JOY MANALO -->
+                  <div class="folder-detail-view folder-detail-1">
+                    <div class="back-bar">
+                      <label for="folder-none" class="back-btn-label">&larr; Back to Folder Directory</label>
+                      <div class="export-actions">
+                        <a href="#export-ok" class="btn btn-secondary btn-sm">Export PDF</a>
+                        <a href="#export-ok" class="btn btn-excel btn-sm">Export Excel</a>
+                        <a href="#sent-pres" class="btn btn-primary btn-sm">Send to President</a>
+                      </div>
+                    </div>
+                    <div>
+                      <h2 class="card-title">Scholar 1</h2>
+                      <p class="card-subtitle mono">SIBD-S-2024-01 · Batangas State University</p>
+                    </div>
+                    <div class="kpi-grid">
+                      <div class="kpi-card"><span class="kpi-label">Attendance Rate</span><span class="kpi-value">100%</span></div>
+                      <div class="kpi-card"><span class="kpi-label">Present</span><span class="kpi-value">1</span></div>
+                      <div class="kpi-card"><span class="kpi-label">Not Attended</span><span class="kpi-value">0</span></div>
+                    </div>
+                    <form action="#saved-att" method="get" class="card" style="background: var(--surface-subtle);">
+                      <h3 class="card-title" style="margin-bottom: 12px;">Record Attendance for Scholar 1</h3>
+                      <div class="form-grid">
+                        <div class="form-group"><label class="form-label">Select Event / Activity</label><select class="form-select"><option>ATE Mentorship Circle &amp; Career Prep</option><option>Youth Leadership &amp; Civic Workshop</option><option>SIBD Monthly General Assembly &amp; Leadership Forum</option><option>Coastal Community Reading &amp; Health Outreach</option></select></div>
+                        <div class="form-group"><label class="form-label">Status</label><select class="form-select"><option>Present</option><option>Not Attended</option></select></div>
+                        <div class="form-group full"><label class="form-label">Notes</label><input type="text" class="form-input" placeholder="Optional attendance remarks..." /></div>
+                        <div class="form-group full form-actions"><button type="submit" class="btn btn-primary">Save Status</button></div>
+                      </div>
+                    </form>
+                    <div>
+                      <h3 class="card-title" style="margin-bottom: 10px;">Individual Attendance History</h3>
+                      <div class="table-wrap">
+                        <table class="data-table">
+                          <thead><tr><th>Activity / Event</th><th>Date</th><th>Current Status</th><th>Notes</th><th>Quick Update</th></tr></thead>
+                          <tbody>
+                            <tr>
+                              <td class="cell-primary">Coastal Community Reading &amp; Health Outreach</td>
+                              <td class="tabular">2026-11-14</td>
+                              <td><span class="status-tag status-success">Present</span></td>
+                              <td>Led literacy booth registration</td>
+                              <td><div class="table-actions"><a href="#saved-att" class="btn btn-secondary btn-sm">Present</a><a href="#saved-att" class="btn btn-secondary btn-sm">Not Attended</a></div></td>
+                            </tr>
+                          </tbody>
+                        </table>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- FOLDER 2 DETAIL: BEA KATRINA MAGBOO -->
+                  <div class="folder-detail-view folder-detail-2">
+                    <div class="back-bar"><label for="folder-none" class="back-btn-label">&larr; Back to Folder Directory</label><div class="export-actions"><a href="#export-ok" class="btn btn-secondary btn-sm">Export PDF</a><a href="#export-ok" class="btn btn-excel btn-sm">Export Excel</a><a href="#sent-pres" class="btn btn-primary btn-sm">Send to President</a></div></div>
+                    <div><h2 class="card-title">Scholar 2</h2><p class="card-subtitle mono">SIBD-S-2024-02 · University of Batangas</p></div>
+                    <div class="kpi-grid"><div class="kpi-card"><span class="kpi-label">Attendance Rate</span><span class="kpi-value">100%</span></div><div class="kpi-card"><span class="kpi-label">Present</span><span class="kpi-value">1</span></div><div class="kpi-card"><span class="kpi-label">Not Attended</span><span class="kpi-value">0</span></div></div>
+                    <div class="table-wrap"><table class="data-table"><thead><tr><th>Activity / Event</th><th>Date</th><th>Current Status</th><th>Quick Update</th></tr></thead><tbody><tr><td class="cell-primary">Coastal Community Reading &amp; Health Outreach</td><td class="tabular">2026-11-14</td><td><span class="status-tag status-success">Present</span></td><td><div class="table-actions"><a href="#saved-att" class="btn btn-secondary btn-sm">Present</a><a href="#saved-att" class="btn btn-secondary btn-sm">Not Attended</a></div></td></tr></tbody></table></div>
+                  </div>
+
+                  <!-- FOLDER 3 DETAIL: CAMILLE ANNE PLATA -->
+                  <div class="folder-detail-view folder-detail-3">
+                    <div class="back-bar"><label for="folder-none" class="back-btn-label">&larr; Back to Folder Directory</label><div class="export-actions"><a href="#export-ok" class="btn btn-secondary btn-sm">Export PDF</a><a href="#export-ok" class="btn btn-excel btn-sm">Export Excel</a><a href="#sent-pres" class="btn btn-primary btn-sm">Send to President</a></div></div>
+                    <div><h2 class="card-title">Scholar 3</h2><p class="card-subtitle mono">SIBD-S-2025-03 · Lyceum of the Philippines University - Batangas</p></div>
+                    <div class="kpi-grid"><div class="kpi-card"><span class="kpi-label">Attendance Rate</span><span class="kpi-value">100%</span></div><div class="kpi-card"><span class="kpi-label">Present</span><span class="kpi-value">1</span></div><div class="kpi-card"><span class="kpi-label">Not Attended</span><span class="kpi-value">0</span></div></div>
+                    <div class="table-wrap"><table class="data-table"><thead><tr><th>Activity / Event</th><th>Date</th><th>Current Status</th><th>Quick Update</th></tr></thead><tbody><tr><td class="cell-primary">Coastal Community Reading &amp; Health Outreach</td><td class="tabular">2026-11-14</td><td><span class="status-tag status-success">Present</span></td><td><div class="table-actions"><a href="#saved-att" class="btn btn-secondary btn-sm">Present</a><a href="#saved-att" class="btn btn-secondary btn-sm">Not Attended</a></div></td></tr></tbody></table></div>
+                  </div>
+
+                  <!-- FOLDER 4 DETAIL: DANICA ROSE MACATANGAY -->
+                  <div class="folder-detail-view folder-detail-4">
+                    <div class="back-bar"><label for="folder-none" class="back-btn-label">&larr; Back to Folder Directory</label><div class="export-actions"><a href="#export-ok" class="btn btn-secondary btn-sm">Export PDF</a><a href="#export-ok" class="btn btn-excel btn-sm">Export Excel</a><a href="#sent-pres" class="btn btn-primary btn-sm">Send to President</a></div></div>
+                    <div><h2 class="card-title">Scholar 4</h2><p class="card-subtitle mono">SIBD-S-2025-04 · TESDA Batangas Provincial Training Center</p></div>
+                    <div class="kpi-grid"><div class="kpi-card"><span class="kpi-label">Attendance Rate</span><span class="kpi-value">100%</span></div><div class="kpi-card"><span class="kpi-label">Present</span><span class="kpi-value">1</span></div><div class="kpi-card"><span class="kpi-label">Not Attended</span><span class="kpi-value">0</span></div></div>
+                    <div class="table-wrap"><table class="data-table"><thead><tr><th>Activity / Event</th><th>Date</th><th>Current Status</th><th>Quick Update</th></tr></thead><tbody><tr><td class="cell-primary">Coastal Community Reading &amp; Health Outreach</td><td class="tabular">2026-11-14</td><td><span class="status-tag status-success">Present</span></td><td><div class="table-actions"><a href="#saved-att" class="btn btn-secondary btn-sm">Present</a><a href="#saved-att" class="btn btn-secondary btn-sm">Not Attended</a></div></td></tr></tbody></table></div>
+                  </div>
+
+                  <!-- FOLDER 5 DETAIL: ERIKA MAE TORRES -->
+                  <div class="folder-detail-view folder-detail-5">
+                    <div class="back-bar"><label for="folder-none" class="back-btn-label">&larr; Back to Folder Directory</label><div class="export-actions"><a href="#export-ok" class="btn btn-secondary btn-sm">Export PDF</a><a href="#export-ok" class="btn btn-excel btn-sm">Export Excel</a><a href="#sent-pres" class="btn btn-primary btn-sm">Send to President</a></div></div>
+                    <div><h2 class="card-title">Scholar 5</h2><p class="card-subtitle mono">SIBD-S-2025-05 · Batangas National High School</p></div>
+                    <div class="kpi-grid"><div class="kpi-card"><span class="kpi-label">Attendance Rate</span><span class="kpi-value">0%</span></div><div class="kpi-card"><span class="kpi-label">Present</span><span class="kpi-value">0</span></div><div class="kpi-card"><span class="kpi-label">Not Attended</span><span class="kpi-value">1</span></div></div>
+                    <div class="table-wrap"><table class="data-table"><thead><tr><th>Activity / Event</th><th>Date</th><th>Current Status</th><th>Quick Update</th></tr></thead><tbody><tr><td class="cell-primary">Coastal Community Reading &amp; Health Outreach</td><td class="tabular">2026-11-14</td><td><span class="status-tag status-neutral">Not Attended</span></td><td><div class="table-actions"><a href="#saved-att" class="btn btn-secondary btn-sm">Present</a><a href="#saved-att" class="btn btn-secondary btn-sm">Not Attended</a></div></td></tr></tbody></table></div>
+                  </div>
+
+                  <!-- FOLDER 6 DETAIL: FRANCINE MAE MENDOZA -->
+                  <div class="folder-detail-view folder-detail-6">
+                    <div class="back-bar"><label for="folder-none" class="back-btn-label">&larr; Back to Folder Directory</label><div class="export-actions"><a href="#export-ok" class="btn btn-secondary btn-sm">Export PDF</a><a href="#export-ok" class="btn btn-excel btn-sm">Export Excel</a><a href="#sent-pres" class="btn btn-primary btn-sm">Send to President</a></div></div>
+                    <div><h2 class="card-title">Scholar 6</h2><p class="card-subtitle mono">SIBD-S-2025-06 · De La Salle Lipa</p></div>
+                    <div class="kpi-grid"><div class="kpi-card"><span class="kpi-label">Attendance Rate</span><span class="kpi-value">100%</span></div><div class="kpi-card"><span class="kpi-label">Present</span><span class="kpi-value">1</span></div><div class="kpi-card"><span class="kpi-label">Not Attended</span><span class="kpi-value">0</span></div></div>
+                    <div class="table-wrap"><table class="data-table"><thead><tr><th>Activity / Event</th><th>Date</th><th>Current Status</th><th>Quick Update</th></tr></thead><tbody><tr><td class="cell-primary">Coastal Community Reading &amp; Health Outreach</td><td class="tabular">2026-11-14</td><td><span class="status-tag status-success">Present</span></td><td><div class="table-actions"><a href="#saved-att" class="btn btn-secondary btn-sm">Present</a><a href="#saved-att" class="btn btn-secondary btn-sm">Not Attended</a></div></td></tr></tbody></table></div>
+                  </div>
+                </section>
+              </div>
+
+              <!-- TAB 2: EVENTS & CAPACITY POLLS (MATCHING DESIGN) -->
+              <div class="tab-panel panel-2">
+                <input type="radio" name="ate-event-view" id="evt-none" class="subview-radio" checked />
+                <input type="radio" name="ate-event-view" id="evt-1" class="subview-radio" />
+                <input type="radio" name="ate-event-view" id="evt-2" class="subview-radio" />
+                <input type="radio" name="ate-event-view" id="evt-3" class="subview-radio" />
+
+                <div class="event-directory-view">
+                  <div class="grid-2">
+                    <article class="ate-event-card">
+                      <div class="ate-event-head">
+                        <h2 class="ate-event-title">ATE Mentorship Circle &amp; Career Prep</h2>
+                        <span class="ate-slot-badge">18 / 25 Slots</span>
+                      </div>
+                      <div class="ate-event-meta">2026-12-14 · 09:00 AM · SIBD Training Room</div>
+                      <div class="ate-progress-track" aria-label="18 of 25 slots filled">
+                        <div class="ate-progress-fill" style="width: 72%;"></div>
+                      </div>
+                      <div class="ate-subbox-grid">
+                        <div class="ate-subbox ate-subbox-tint">
+                          <div class="ate-subbox-label ate-label-green">Attending (4 Sample Roster)</div>
+                          <div class="ate-subbox-text">Scholar 1, Scholar 2, Scholar 3, Scholar 4</div>
+                        </div>
+                        <div class="ate-subbox">
+                          <div class="ate-subbox-label ate-label-amber">Not Attending / Pending</div>
+                          <div class="ate-subbox-text">Scholar 5 (Conflict with lab exam)</div>
+                        </div>
+                      </div>
+                      <div class="ate-event-foot">
+                        <span>First-come, first-served attendance poll</span>
+                        <label for="evt-1" class="btn btn-secondary btn-sm">Manage Roster &amp; Roll Sheet &rarr;</label>
+                      </div>
+                    </article>
+
+                    <article class="ate-event-card">
+                      <div class="ate-event-head">
+                        <h2 class="ate-event-title">Youth Leadership &amp; Civic Workshop</h2>
+                        <span class="ate-slot-badge">22 / 30 Slots</span>
+                      </div>
+                      <div class="ate-event-meta">2026-12-20 · 01:30 PM · Batangas City Youth Hub</div>
+                      <div class="ate-progress-track" aria-label="22 of 30 slots filled">
+                        <div class="ate-progress-fill navy" style="width: 73%;"></div>
+                      </div>
+                      <div class="ate-subbox-grid">
+                        <div class="ate-subbox ate-subbox-tint">
+                          <div class="ate-subbox-label ate-label-green">Attending (All 5 Core Scholars)</div>
+                          <div class="ate-subbox-text">All 5 profiled scholars confirmed attendance.</div>
+                        </div>
+                        <div class="ate-subbox">
+                          <div class="ate-subbox-label ate-label-slate">Remaining Capacity</div>
+                          <div class="ate-subbox-text">8 slots open for partner student guests.</div>
+                        </div>
+                      </div>
+                      <div class="ate-event-foot">
+                        <span>Core scholar roster confirmed</span>
+                        <label for="evt-2" class="btn btn-secondary btn-sm">Manage Roster &amp; Roll Sheet &rarr;</label>
+                      </div>
+                    </article>
+                  </div>
+
+                  <div class="grid-2" style="margin-top: 20px;">
+                    <article class="ate-event-card">
+                      <div class="ate-event-head">
+                        <h2 class="ate-event-title">SIBD Monthly General Assembly &amp; Leadership Forum</h2>
+                        <span class="ate-slot-badge">3 / 8 Slots</span>
+                      </div>
+                      <div class="ate-event-meta">2027-01-18 · 10:00 AM · SIBD Civic Hall, Batangas City</div>
+                      <div class="ate-progress-track" aria-label="3 of 8 scholar slots filled">
+                        <div class="ate-progress-fill" style="width: 38%;"></div>
+                      </div>
+                      <div class="ate-subbox-grid">
+                        <div class="ate-subbox ate-subbox-tint">
+                          <div class="ate-subbox-label ate-label-green">Attending (3 Scholars)</div>
+                          <div class="ate-subbox-text">Scholar 1, Scholar 2, Scholar 3</div>
+                        </div>
+                        <div class="ate-subbox">
+                          <div class="ate-subbox-label ate-label-amber">Not Attending (1)</div>
+                          <div class="ate-subbox-text">Scholar 5 (Excused academic review)</div>
+                        </div>
+                      </div>
+                      <div class="ate-event-foot">
+                        <span>5 scholar slots remaining</span>
+                        <label for="evt-1" class="btn btn-secondary btn-sm">Update Slot Limit &amp; Poll &rarr;</label>
+                      </div>
+                    </article>
+
+                    <article class="ate-event-card">
+                      <div class="ate-event-head">
+                        <h2 class="ate-event-title">Coastal Community Reading &amp; Health Outreach</h2>
+                        <span class="ate-slot-badge neutral">Completed</span>
+                      </div>
+                      <div class="ate-event-meta">2026-11-14 · 08:30 AM · Brgy. Sta. Clara Covered Court</div>
+                      <div class="ate-progress-track" aria-label="4 of 5 attended">
+                        <div class="ate-progress-fill navy" style="width: 80%;"></div>
+                      </div>
+                      <div class="ate-subbox-grid">
+                        <div class="ate-subbox ate-subbox-tint">
+                          <div class="ate-subbox-label ate-label-green">Recorded Attendance</div>
+                          <div class="ate-subbox-text">4 Present (Scholar 1, Scholar 2, Scholar 3, Scholar 4)</div>
+                        </div>
+                        <div class="ate-subbox">
+                          <div class="ate-subbox-label ate-label-amber">Not Attended / Excused</div>
+                          <div class="ate-subbox-text">1 Not Attended (Scholar 5 · Notified)</div>
+                        </div>
+                      </div>
+                      <div class="ate-event-foot">
+                        <span>Official event roll sheet archived</span>
+                        <label for="evt-3" class="btn btn-secondary btn-sm">Open Event Sheet &rarr;</label>
+                      </div>
+                    </article>
+                  </div>
+                </div>
+
+                <!-- EVENT 1 DETAIL: ATE MENTORSHIP CIRCLE / GENERAL ASSEMBLY -->
+                <section class="card event-detail-view event-detail-1">
+                  <div class="back-bar">
+                    <label for="evt-none" class="back-btn-label">&larr; Back to Events &amp; Capacity Polls</label>
+                    <div class="export-actions">
+                      <a href="#export-ok" class="btn btn-secondary btn-sm">Export PDF</a>
+                      <a href="#export-ok" class="btn btn-excel btn-sm">Export Excel</a>
+                      <a href="#sent-pres" class="btn btn-primary btn-sm">Send to President</a>
+                    </div>
+                  </div>
+                  <div>
+                    <h2 class="card-title">ATE Mentorship Circle &amp; Career Prep</h2>
+                    <p class="card-subtitle">2026-12-14 · 09:00 AM · SIBD Training Room · 18 / 25 Slots Reserved</p>
+                  </div>
+                  <div class="card" style="background: var(--surface-subtle);">
+                    <div class="meta-line" style="justify-content: space-between; margin-bottom: 12px; flex-wrap: wrap;">
+                      <div>
+                        <strong style="color: var(--ate-navy);">Scholar Attendance Poll (18 / 25 Slots · First-Come, First-Served)</strong>
+                        <div class="form-hint">Adjust total event capacity or review confirmed scholar sign-ups below.</div>
+                      </div>
+                      <form action="#cap-updated" method="get" style="display: flex; align-items: center; gap: 8px;">
+                        <input type="number" class="form-input tabular" value="25" style="width: 78px; padding: 6px 10px;" aria-label="Slot limit" />
+                        <button type="submit" class="btn btn-secondary btn-sm">Update Slot Limit</button>
+                      </form>
+                    </div>
+                    <div class="poll-split-grid">
+                      <div class="poll-box">
+                        <h4>Attending Sample Roster (4 Core Scholars)</h4>
+                        <ul class="poll-list">
+                          <li><span>1. Scholar 1 <span class="mono">(SIBD-S-2024-01)</span></span><span class="tabular">2026-12-02 09:30</span></li>
+                          <li><span>2. Scholar 2 <span class="mono">(SIBD-S-2024-02)</span></span><span class="tabular">2026-12-03 11:00</span></li>
+                          <li><span>3. Scholar 3 <span class="mono">(SIBD-S-2025-03)</span></span><span class="tabular">2026-12-03 15:20</span></li>
+                          <li><span>4. Scholar 4 <span class="mono">(SIBD-S-2025-04)</span></span><span class="tabular">2026-12-04 10:05</span></li>
+                        </ul>
+                      </div>
+                      <div class="poll-box">
+                        <h4>Not Attending / Pending (1)</h4>
+                        <ul class="poll-list">
+                          <li><span>Scholar 5 <span class="mono">(Conflict with lab exam)</span></span><span class="tabular">2026-12-04 08:15</span></li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                </section>
+
+                <!-- EVENT 2 DETAIL: YOUTH LEADERSHIP & CIVIC WORKSHOP -->
+                <section class="card event-detail-view event-detail-2">
+                  <div class="back-bar"><label for="evt-none" class="back-btn-label">&larr; Back to Events &amp; Capacity Polls</label><div class="export-actions"><a href="#export-ok" class="btn btn-secondary btn-sm">Export PDF</a><a href="#export-ok" class="btn btn-excel btn-sm">Export Excel</a><a href="#sent-pres" class="btn btn-primary btn-sm">Send to President</a></div></div>
+                  <div><h2 class="card-title">Youth Leadership &amp; Civic Workshop</h2><p class="card-subtitle">2026-12-20 · 01:30 PM · Batangas City Youth Hub · 22 / 30 Slots</p></div>
+                  <div class="poll-split-grid">
+                    <div class="poll-box"><h4>Attending Core Scholars (5 / 5)</h4><ul class="poll-list"><li><span>1. Scholar 1</span><span class="tabular">Confirmed</span></li><li><span>2. Scholar 2</span><span class="tabular">Confirmed</span></li><li><span>3. Scholar 3</span><span class="tabular">Confirmed</span></li><li><span>4. Scholar 4</span><span class="tabular">Confirmed</span></li><li><span>5. Scholar 5</span><span class="tabular">Confirmed</span></li></ul></div>
+                    <div class="poll-box"><h4>Remaining Capacity</h4><p class="form-hint">8 slots remain open for partner student guests (17 partner guests currently registered).</p></div>
+                  </div>
+                </section>
+
+                <!-- EVENT 3 DETAIL: COMPLETED EVENT SHEET -->
+                <section class="card event-detail-view event-detail-3">
+                  <div class="back-bar"><label for="evt-none" class="back-btn-label">&larr; Back to Events &amp; Capacity Polls</label><div class="export-actions"><a href="#export-ok" class="btn btn-secondary btn-sm">Export PDF</a><a href="#export-ok" class="btn btn-excel btn-sm">Export Excel</a><a href="#sent-pres" class="btn btn-primary btn-sm">Send to President</a></div></div>
+                  <div><h2 class="card-title">Coastal Community Reading &amp; Health Outreach</h2><p class="card-subtitle">2026-11-14 · Brgy. Sta. Clara Covered Court</p></div>
+                  <div class="table-wrap"><table class="data-table"><thead><tr><th>Scholar</th><th>Status</th><th>Update</th></tr></thead><tbody><tr><td class="cell-primary">Scholar 1</td><td><span class="status-tag status-success">Present</span></td><td><a href="#saved-att" class="btn btn-secondary btn-sm">Edit</a></td></tr><tr><td class="cell-primary">Scholar 2</td><td><span class="status-tag status-success">Present</span></td><td><a href="#saved-att" class="btn btn-secondary btn-sm">Edit</a></td></tr><tr><td class="cell-primary">Scholar 3</td><td><span class="status-tag status-success">Present</span></td><td><a href="#saved-att" class="btn btn-secondary btn-sm">Edit</a></td></tr><tr><td class="cell-primary">Scholar 4</td><td><span class="status-tag status-success">Present</span></td><td><a href="#saved-att" class="btn btn-secondary btn-sm">Edit</a></td></tr><tr><td class="cell-primary">Scholar 5</td><td><span class="status-tag status-neutral">Not Attended</span></td><td><a href="#saved-att" class="btn btn-secondary btn-sm">Edit</a></td></tr></tbody></table></div>
+                </section>
+              </div>
+            </div>
+          </div>
+        </main>
+      </div>
+    </div>
+
+    <div id="modal-create-event" class="modal-overlay">
+      <a href="#" class="modal-backdrop-close"></a>
+      <div class="modal-dialog">
+        <div class="modal-head"><h2>Create Scholar Activity</h2><a href="#" class="modal-close">&times;</a></div>
+        <form action="#saved-att" method="get" class="form-grid">
+          <div class="form-group full"><label class="form-label">Activity Title</label><input type="text" class="form-input" placeholder="e.g., ATE Scholars Study Skills Workshop" /></div>
+          <div class="form-group"><label class="form-label">Date</label><input type="date" class="form-input" /></div>
+          <div class="form-group"><label class="form-label">Time</label><input type="text" class="form-input" placeholder="02:00 PM" /></div>
+          <div class="form-group"><label class="form-label">Venue</label><input type="text" class="form-input" placeholder="SIBD Training Room" /></div>
+          <div class="form-group"><label class="form-label">Slot Capacity Limit</label><input type="number" class="form-input" value="25" /></div>
+          <div class="form-group full"><label class="form-label">Description &amp; Instructions</label><textarea class="form-textarea" placeholder="Instructions for participating scholars..."></textarea></div>
+          <div class="form-group full form-actions"><a href="#" class="btn btn-secondary">Cancel</a><button type="submit" class="btn btn-primary">Create Activity</button></div>
+        </form>
+      </div>
+    </div>
+
+    <div id="saved-att" class="modal-overlay"><a href="#" class="modal-backdrop-close"></a><div class="modal-dialog"><div class="modal-head"><h2>Attendance Saved</h2><a href="#" class="modal-close">&times;</a></div><p class="item-desc">The scholar attendance record has been updated.</p><div class="form-actions" style="margin-top: 16px;"><a href="#" class="btn btn-primary">Done</a></div></div></div>
+    <div id="export-ok" class="modal-overlay"><a href="#" class="modal-backdrop-close"></a><div class="modal-dialog"><div class="modal-head"><h2>Report Export Prepared</h2><a href="#" class="modal-close">&times;</a></div><p class="item-desc">Your formatted scholar attendance report export has been prepared.</p><div class="form-actions" style="margin-top: 16px;"><a href="#" class="btn btn-primary">Done</a></div></div></div>
+    <div id="sent-pres" class="modal-overlay"><a href="#" class="modal-backdrop-close"></a><div class="modal-dialog"><div class="modal-head"><h2>Report Sent to President</h2><a href="#" class="modal-close">&times;</a></div><p class="item-desc">The attendance report has been submitted to the President's dashboard.</p><div class="form-actions" style="margin-top: 16px;"><a href="#" class="btn btn-primary">Done</a></div></div></div>
+    <div id="cap-updated" class="modal-overlay"><a href="#" class="modal-backdrop-close"></a><div class="modal-dialog"><div class="modal-head"><h2>Slot Limit Updated</h2><a href="#" class="modal-close">&times;</a></div><p class="item-desc">The first-come, first-served attendance slot capacity has been updated.</p><div class="form-actions" style="margin-top: 16px;"><a href="#" class="btn btn-primary">Done</a></div></div></div>
+  </body>
+</html>

@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>System Audit Log — President | Soroptimized</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/president.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <input type="checkbox" id="sidebar-toggle" class="sidebar-toggle-input" aria-label="Toggle navigation menu" />
+      <label for="sidebar-toggle" class="sidebar-backdrop" aria-hidden="true"></label>
+      <aside class="sidebar" aria-label="President Navigation">
+        <div class="sidebar-brand">
+          <div class="brand-mark"><img src="../assets/aistudio/sorop_logo_e7414180.png" alt="Soroptimized Logo" class="brand-logo-img" /></div>
+          <div class="brand-text"><span class="brand-title">Soroptimized</span><span class="brand-sub">President · Full Admin</span></div>
+          <label for="sidebar-toggle" class="sidebar-close-btn" aria-label="Close navigation">&times;</label>
+        </div>
+        <nav class="sidebar-nav">
+          <a href="dashboard.html" class="nav-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="9"/><rect x="14" y="3" width="7" height="5"/><rect x="14" y="12" width="7" height="9"/><rect x="3" y="16" width="7" height="5"/></svg><span>Dashboard</span></a>
+          <a href="members.html" class="nav-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg><span>Members Profile</span></a>
+          <a href="scholars.html" class="nav-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg><span>Scholars Profile</span></a>
+          <a href="decisions.html" class="nav-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 11 12 14 22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg><span>Scholarship Decisions</span><span class="nav-count">1</span></a>
+          <a href="announcements.html" class="nav-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l18-5v12L3 13v-2z"/><path d="M11.6 16.8a3 3 0 1 1-5.8-1.6"/></svg><span>Announcement Management</span></a>
+          <a href="reports.html" class="nav-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg><span>Reports and Analytics</span></a>
+          <a href="users.html" class="nav-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="8.5" cy="7" r="4"/><line x1="20" y1="8" x2="20" y2="14"/><line x1="23" y1="11" x2="17" y2="11"/></svg><span>User &amp; Role Management</span></a>
+          <a href="settings.html" class="nav-link active"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg><span>Settings and Audit Log</span></a>
+        </nav>
+        <div class="sidebar-footer">
+          <div class="sidebar-user"><div class="sidebar-avatar-initials">PR</div><div class="sidebar-user-meta"><div class="sidebar-user-name">President</div><div class="sidebar-user-role">President · SIBD</div></div></div>
+          <a href="../index.html" class="logout-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/></svg><span>Logout</span></a>
+        </div>
+      </aside>
+
+      <div class="main-workspace">
+        <header class="topbar">
+          <div class="topbar-left">
+            <label for="sidebar-toggle" class="mobile-menu-btn" aria-label="Open menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg></label>
+            <div class="breadcrumb-group"><div class="breadcrumb"><a href="dashboard.html">President</a><span>/</span><span>Audit Log</span></div><div class="topbar-title">System Audit Log</div></div>
+          </div>
+          <div class="topbar-right">
+            <a href="settings.html" class="topbar-profile"><div class="topbar-avatar-initials">PR</div><div class="topbar-user-info"><span class="topbar-user-name">President</span><span class="topbar-user-role">Club President</span></div></a>
+          </div>
+        </header>
+
+        <main class="content">
+          <div class="page-header">
+            <div class="page-heading"><h1>System Audit Log</h1></div>
+            <div class="page-actions"><a href="settings.html" class="btn btn-secondary">Organization Settings</a></div>
+          </div>
+          <section class="card">
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead><tr><th>Timestamp</th><th>Actor &amp; Role</th><th>Action</th><th>Details</th></tr></thead>
+                <tbody>
+                  <tr><td class="tabular">2026-12-05 18:00:00</td><td class="cell-primary">ATE Chairperson (ATE Chair)</td><td><span class="audit-action-code">SUBMIT_MONITORING_REPORT</span></td><td>Submitted 1st Semester Academic Standing &amp; Probation Summary</td></tr>
+                  <tr><td class="tabular">2026-12-05 14:20:00</td><td class="cell-primary">President (President)</td><td><span class="audit-action-code">PUBLISH_ANNOUNCEMENT</span></td><td>Published SIBD Annual Founders Day Gala (Audience: Both)</td></tr>
+                  <tr><td class="tabular">2026-12-01 13:30:00</td><td class="cell-primary">Recording Secretary (Secretary)</td><td><span class="audit-action-code">SUBMIT_ATTENDANCE_REPORT</span></td><td>Submitted Q4 Outreach &amp; Assembly Member Attendance Report</td></tr>
+                  <tr><td class="tabular">2026-11-27 16:15:00</td><td class="cell-primary">ATE Chairperson (ATE Chair)</td><td><span class="audit-action-code">FORWARD_APPLICATION</span></td><td>Forwarded App #2 (Scholar 4 · LYD) to President</td></tr>
+                  <tr><td class="tabular">2026-09-20 09:00:00</td><td class="cell-primary">President (President)</td><td><span class="audit-action-code">APPROVE_SCHOLARSHIP</span></td><td>Approved App #1 (Scholar 1 · ATE Scholarship Program)</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+        </main>
+      </div>
+    </div>
+  </body>
+</html>

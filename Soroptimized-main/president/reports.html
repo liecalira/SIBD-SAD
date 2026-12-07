@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Reports and Analytics — President | Soroptimized</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/president.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <input type="checkbox" id="sidebar-toggle" class="sidebar-toggle-input" aria-label="Toggle navigation menu" />
+      <label for="sidebar-toggle" class="sidebar-backdrop" aria-hidden="true"></label>
+      <aside class="sidebar" aria-label="President Navigation">
+        <div class="sidebar-brand">
+          <div class="brand-mark"><img src="../assets/aistudio/sorop_logo_e7414180.png" alt="Soroptimized Logo" class="brand-logo-img" /></div>
+          <div class="brand-text"><span class="brand-title">Soroptimized</span><span class="brand-sub">President · Full Admin</span></div>
+          <label for="sidebar-toggle" class="sidebar-close-btn" aria-label="Close navigation">&times;</label>
+        </div>
+        <nav class="sidebar-nav">
+          <a href="dashboard.html" class="nav-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="9"/><rect x="14" y="3" width="7" height="5"/><rect x="14" y="12" width="7" height="9"/><rect x="3" y="16" width="7" height="5"/></svg><span>Dashboard</span></a>
+          <a href="members.html" class="nav-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg><span>Members Profile</span></a>
+          <a href="scholars.html" class="nav-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg><span>Scholars Profile</span></a>
+          <a href="decisions.html" class="nav-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 11 12 14 22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg><span>Scholarship Decisions</span><span class="nav-count">1</span></a>
+          <a href="announcements.html" class="nav-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l18-5v12L3 13v-2z"/><path d="M11.6 16.8a3 3 0 1 1-5.8-1.6"/></svg><span>Announcement Management</span></a>
+          <a href="reports.html" class="nav-link active"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg><span>Reports and Analytics</span></a>
+          <a href="users.html" class="nav-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="8.5" cy="7" r="4"/><line x1="20" y1="8" x2="20" y2="14"/><line x1="23" y1="11" x2="17" y2="11"/></svg><span>User &amp; Role Management</span></a>
+          <a href="settings.html" class="nav-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg><span>Settings and Audit Log</span></a>
+        </nav>
+        <div class="sidebar-footer">
+          <div class="sidebar-user"><div class="sidebar-avatar-initials">PR</div><div class="sidebar-user-meta"><div class="sidebar-user-name">President</div><div class="sidebar-user-role">President · SIBD</div></div></div>
+          <a href="../index.html" class="logout-link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/></svg><span>Logout</span></a>
+        </div>
+      </aside>
+
+      <div class="main-workspace">
+        <header class="topbar">
+          <div class="topbar-left">
+            <label for="sidebar-toggle" class="mobile-menu-btn" aria-label="Open menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg></label>
+            <div class="breadcrumb-group"><div class="breadcrumb"><a href="dashboard.html">President</a><span>/</span><span>Reports and Analytics</span></div><div class="topbar-title">Reports and Analytics</div></div>
+          </div>
+          <div class="topbar-right">
+            <a href="settings.html" class="topbar-profile"><div class="topbar-avatar-initials">PR</div><div class="topbar-user-info"><span class="topbar-user-name">President</span><span class="topbar-user-role">Club President</span></div></a>
+          </div>
+        </header>
+
+        <main class="content">
+          <div class="page-header">
+            <div class="page-heading">
+              <h1>Reports and Analytics</h1>
+            </div>
+          </div>
+
+          <section class="card">
+            <div class="card-header"><div><h2 class="card-title">Submitted Reports from Recording Secretary &amp; ATE Chair</h2><p class="card-subtitle">Inspect submissions, enter presidential remarks, and mark reports as reviewed</p></div></div>
+            <div class="table-wrap">
+              <table class="data-table">
+                <thead><tr><th>Report Title</th><th>Module</th><th>Submitted By</th><th>Date</th><th>Status</th><th>Actions</th></tr></thead>
+                <tbody>
+                  <tr>
+                    <td class="cell-primary">Q4 Outreach &amp; Assembly Member Attendance Report</td>
+                    <td>Members Attendance</td>
+                    <td>Recording Secretary</td>
+                    <td class="tabular">2026-12-01</td>
+                    <td><span class="status-tag status-warn">Submitted</span></td>
+                    <td><div class="table-actions"><a href="#modal-review-report" class="btn btn-primary btn-sm">View &amp; Review</a><a href="#export-ok" class="btn btn-secondary btn-sm">PDF</a><a href="#export-ok" class="btn btn-excel btn-sm">Excel</a></div></td>
+                  </tr>
+                  <tr>
+                    <td class="cell-primary">1st Semester Academic Standing &amp; Probation Summary</td>
+                    <td>Scholars Monitoring</td>
+                    <td>ATE Chairperson (ATE Chair)</td>
+                    <td class="tabular">2026-12-05</td>
+                    <td><span class="status-tag status-warn">Submitted</span></td>
+                    <td><div class="table-actions"><a href="#modal-review-report" class="btn btn-primary btn-sm">View &amp; Review</a><a href="#export-ok" class="btn btn-secondary btn-sm">PDF</a><a href="#export-ok" class="btn btn-excel btn-sm">Excel</a></div></td>
+                  </tr>
+                  <tr>
+                    <td class="cell-primary">FY 2026 Official Chapter Membership Roster</td>
+                    <td>Members Profile</td>
+                    <td>Recording Secretary</td>
+                    <td class="tabular">2026-10-15</td>
+                    <td><span class="status-tag status-success">Reviewed</span></td>
+                    <td><div class="table-actions"><a href="#modal-review-report" class="btn btn-secondary btn-sm">View &amp; Review</a><a href="#export-ok" class="btn btn-secondary btn-sm">PDF</a><a href="#export-ok" class="btn btn-excel btn-sm">Excel</a></div></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <section class="card">
+            <div class="card-header">
+              <div><h2 class="card-title">Organization-Wide Analytics &amp; Exports</h2><p class="card-subtitle">Select an analytics tab or filter by date range before exporting</p></div>
+              <div class="export-actions">
+                <a href="#export-ok" class="btn btn-secondary btn-sm">Export PDF</a>
+                <a href="#export-ok" class="btn btn-excel btn-sm">Export Excel</a>
+              </div>
+            </div>
+
+            <form action="#filter-applied" method="get" class="filter-bar">
+              <div class="form-group" style="min-width: 170px;"><label class="form-label">From Date</label><input type="date" class="form-input" value="2026-09-01" /></div>
+              <div class="form-group" style="min-width: 170px;"><label class="form-label">To Date</label><input type="date" class="form-input" value="2027-01-31" /></div>
+              <div class="form-group" style="justify-content: flex-end; align-self: flex-end;"><button type="submit" class="btn btn-primary">Apply Date Filter</button></div>
+            </form>
+
+            <div class="css-tabs">
+              <input type="radio" name="analytics-tabs" id="tab-1" class="tab-radio" checked />
+              <input type="radio" name="analytics-tabs" id="tab-2" class="tab-radio" />
+              <input type="radio" name="analytics-tabs" id="tab-3" class="tab-radio" />
+              <input type="radio" name="analytics-tabs" id="tab-4" class="tab-radio" />
+              <input type="radio" name="analytics-tabs" id="tab-5" class="tab-radio" />
+              <input type="radio" name="analytics-tabs" id="tab-6" class="tab-radio" />
+
+              <div class="tab-bar">
+                <label for="tab-1" class="tab-label">Member Attendance</label>
+                <label for="tab-2" class="tab-label">Scholar Attendance</label>
+                <label for="tab-3" class="tab-label">Academic Performance</label>
+                <label for="tab-4" class="tab-label">Scholarship Applications</label>
+                <label for="tab-5" class="tab-label">Member Roster</label>
+                <label for="tab-6" class="tab-label">Scholar Roster</label>
+              </div>
+
+              <div class="tab-panels">
+                <div class="tab-panel panel-1">
+                  <div class="table-wrap"><table class="data-table"><thead><tr><th>Event</th><th>Date</th><th>Present</th><th>Absent</th><th>Participation Rate</th></tr></thead><tbody><tr><td class="cell-primary">Coastal Community Reading &amp; Health Outreach</td><td class="tabular">2026-11-14</td><td>5</td><td>1</td><td class="tabular">83.3%</td></tr><tr><td class="cell-primary">SIBD Monthly General Assembly &amp; Leadership Forum</td><td class="tabular">2027-01-18</td><td>5</td><td>1</td><td class="tabular">83.3%</td></tr></tbody></table></div>
+                </div>
+                <div class="tab-panel panel-2">
+                  <div class="table-wrap"><table class="data-table"><thead><tr><th>Scholar</th><th>School</th><th>Present</th><th>Not Attended</th><th>Rate</th></tr></thead><tbody><tr><td class="cell-primary">Scholar 1</td><td>Batangas State University</td><td>1</td><td>0</td><td class="tabular">100%</td></tr><tr><td class="cell-primary">Scholar 2</td><td>University of Batangas</td><td>1</td><td>0</td><td class="tabular">100%</td></tr><tr><td class="cell-primary">Scholar 3</td><td>LPU Batangas</td><td>1</td><td>0</td><td class="tabular">100%</td></tr><tr><td class="cell-primary">Scholar 4</td><td>TESDA Batangas</td><td>1</td><td>0</td><td class="tabular">100%</td></tr><tr><td class="cell-primary">Scholar 5</td><td>Batangas National High School</td><td>0</td><td>1</td><td class="tabular">0%</td></tr></tbody></table></div>
+                </div>
+                <div class="tab-panel panel-3">
+                  <div class="table-wrap"><table class="data-table"><thead><tr><th>Scholar</th><th>Program</th><th>Latest GWA</th><th>Standing</th></tr></thead><tbody><tr><td class="cell-primary">Scholar 1</td><td>ATE</td><td class="tabular">1.38</td><td><span class="status-tag status-success">Dean's List</span></td></tr><tr><td class="cell-primary">Scholar 3</td><td>ATE</td><td class="tabular">1.41</td><td><span class="status-tag status-success">Dean's List</span></td></tr><tr><td class="cell-primary">Scholar 2</td><td>ATE</td><td class="tabular">1.62</td><td><span class="status-tag status-info">Good Standing</span></td></tr><tr><td class="cell-primary">Scholar 4</td><td>LYD</td><td class="tabular">1.74</td><td><span class="status-tag status-info">Good Standing</span></td></tr><tr><td class="cell-primary">Scholar 5</td><td>DIBI</td><td class="tabular">2.35</td><td><span class="status-tag status-warn">Needs Assistance</span></td></tr></tbody></table></div>
+                </div>
+                <div class="tab-panel panel-4">
+                  <div class="table-wrap"><table class="data-table"><thead><tr><th>App ID</th><th>Applicant</th><th>Program</th><th>Stage</th></tr></thead><tbody><tr><td class="mono">APP-001</td><td class="cell-primary">Scholar 1</td><td>ATE Scholarship Program</td><td><span class="status-tag status-success">Approved</span></td></tr><tr><td class="mono">APP-002</td><td class="cell-primary">Scholar 4</td><td>Live Your Dream (LYD)</td><td><span class="status-tag status-info">Forwarded to President</span></td></tr><tr><td class="mono">APP-003</td><td class="cell-primary">Scholar 5</td><td>Dream It, Be It (DIBI)</td><td><span class="status-tag status-warn">Under ATE Chair Review</span></td></tr></tbody></table></div>
+                </div>
+                <div class="tab-panel panel-5">
+                  <div class="table-wrap"><table class="data-table"><thead><tr><th>Member ID</th><th>Full Name</th><th>Position</th><th>Status</th></tr></thead><tbody><tr><td class="mono">SIBD-M-001</td><td class="cell-primary">President</td><td>President</td><td><span class="status-tag status-success">Active</span></td></tr><tr><td class="mono">SIBD-M-002</td><td class="cell-primary">Recording Secretary</td><td>Recording Secretary</td><td><span class="status-tag status-success">Active</span></td></tr><tr><td class="mono">SIBD-M-003</td><td class="cell-primary">ATE Chairperson</td><td>ATE Chair</td><td><span class="status-tag status-success">Active</span></td></tr><tr><td class="mono">SIBD-M-004</td><td class="cell-primary">Member</td><td>Committee Member</td><td><span class="status-tag status-success">Active</span></td></tr><tr><td class="mono">SIBD-M-005</td><td class="cell-primary">Board Member</td><td>Board Member</td><td><span class="status-tag status-success">Active</span></td></tr><tr><td class="mono">SIBD-M-006</td><td class="cell-primary">Honorary Member</td><td>Honorary Member</td><td><span class="status-tag status-info">Honorary</span></td></tr></tbody></table></div>
+                </div>
+                <div class="tab-panel panel-6">
+                  <div class="table-wrap"><table class="data-table"><thead><tr><th>Scholar ID</th><th>Full Name</th><th>School</th><th>Program</th><th>Status</th></tr></thead><tbody><tr><td class="mono">SIBD-S-2024-01</td><td class="cell-primary">Scholar 1</td><td>Batangas State University</td><td>ATE</td><td><span class="status-tag status-success">Active</span></td></tr><tr><td class="mono">SIBD-S-2024-02</td><td class="cell-primary">Scholar 2</td><td>University of Batangas</td><td>ATE</td><td><span class="status-tag status-success">Active</span></td></tr><tr><td class="mono">SIBD-S-2025-03</td><td class="cell-primary">Scholar 3</td><td>LPU Batangas</td><td>ATE</td><td><span class="status-tag status-success">Active</span></td></tr><tr><td class="mono">SIBD-S-2025-04</td><td class="cell-primary">Scholar 4</td><td>TESDA Batangas</td><td>LYD</td><td><span class="status-tag status-success">Active</span></td></tr><tr><td class="mono">SIBD-S-2025-05</td><td class="cell-primary">Scholar 5</td><td>Batangas National High School</td><td>DIBI</td><td><span class="status-tag status-warn">Pending Renewal</span></td></tr></tbody></table></div>
+                </div>
+              </div>
+            </div>
+          </section>
+        </main>
+      </div>
+    </div>
+
+    <div id="modal-review-report" class="modal-overlay">
+      <a href="#" class="modal-backdrop-close"></a>
+      <div class="modal-dialog">
+        <div class="modal-head"><div><h2>View &amp; Review Officer Report</h2><span class="card-subtitle">Submitted Officer Summary &amp; Export Controls</span></div><a href="#" class="modal-close">&times;</a></div>
+        <div class="export-actions" style="margin-bottom: 14px;">
+          <a href="#export-ok" class="btn btn-secondary btn-sm">Export PDF</a>
+          <a href="#export-ok" class="btn btn-excel btn-sm">Export Excel</a>
+        </div>
+        <form action="#reviewed-ok" method="get" class="form-grid">
+          <div class="form-group full"><label class="form-label">President Remarks / Acknowledgment</label><textarea class="form-textarea">Reviewed and acknowledged. Approved academic mentoring support where flagged.</textarea></div>
+          <div class="form-group full form-actions"><a href="#" class="btn btn-secondary">Close</a><button type="submit" class="btn btn-primary">Mark as Reviewed</button></div>
+        </form>
+      </div>
+    </div>
+
+    <div id="export-ok" class="modal-overlay"><a href="#" class="modal-backdrop-close"></a><div class="modal-dialog"><div class="modal-head"><h2>Report Export Prepared</h2><a href="#" class="modal-close">&times;</a></div><p class="item-desc">The requested PDF or Excel report export has been prepared.</p><div class="form-actions" style="margin-top: 16px;"><a href="#" class="btn btn-primary">Done</a></div></div></div>
+    <div id="reviewed-ok" class="modal-overlay"><a href="#" class="modal-backdrop-close"></a><div class="modal-dialog"><div class="modal-head"><h2>Report Marked as Reviewed</h2><a href="#" class="modal-close">&times;</a></div><p class="item-desc">Your presidential remarks and review confirmation have been saved.</p><div class="form-actions" style="margin-top: 16px;"><a href="#" class="btn btn-primary">Done</a></div></div></div>
+    <div id="filter-applied" class="modal-overlay"><a href="#" class="modal-backdrop-close"></a><div class="modal-dialog"><div class="modal-head"><h2>Date Filter Applied</h2><a href="#" class="modal-close">&times;</a></div><p class="item-desc">Analytics datasets are filtered to the selected date range.</p><div class="form-actions" style="margin-top: 16px;"><a href="#" class="btn btn-primary">Done</a></div></div></div>
+  </body>
+</html>

@@ -1,0 +1,13 @@
+{
+  "name": "soroptimized-sibd",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node server.mjs",
+    "start": "node server.mjs",
+    "build": "node build.mjs",
+    "lint": "node --check server.mjs && node --check build.mjs",
+    "clean": "rm -rf dist"
+  }
+}
