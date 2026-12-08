@@ -2244,31 +2244,45 @@ body.login-body {
   background-color: #1e5496;
 }
 
-/* Members Sub-Role Pill Selector (Pure CSS) */
+/* Members Sub-Role Pill Selector */
+
+/* Members Sub-Role Pill Selector */
+
 .member-role-pills {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 6px;
-  margin-bottom: 14px;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 7px;
+    width: 100%;
+    margin-bottom: 12px;
 }
 
 .member-role-pill {
-  padding: 6px 4px;
-  border: 1px solid #e2e8f0;
-  border-radius: 999px;
-  text-align: center;
-  font-size: 0.75rem;
-  font-weight: 600;
-  color: #64748b;
-  background-color: #f8fafc;
-  cursor: pointer;
-  white-space: nowrap;
-  transition: all var(--transition-fast);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    width: 100%;
+    min-width: 0;
+    min-height: 38px;
+    padding: 7px 6px;
+
+    border: 1px solid #e2e8f0;
+    border-radius: 999px;
+    text-align: center;
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 1.2;
+    color: #64748b;
+    background-color: #f8fafc;
+    cursor: pointer;
+    white-space: normal;
+    overflow-wrap: break-word;
+    transition: all var(--transition-fast);
 }
 
 .member-role-pill:hover {
-  color: #1e293b;
-  border-color: #cbd5e1;
+    color: #1e293b;
+    border-color: #cbd5e1;
 }
 
 #member-role-regular:checked ~ .member-role-pills label[for="member-role-regular"],
@@ -2354,10 +2368,6 @@ body.login-body {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
-
-/* ==========================================================================
-   VIDEO-ALIGNED WELCOME BANNERS, SCHOLAR FOLDERS & SUB-VIEWS (Pure CSS)
-   ========================================================================== */
 
 .welcome-banner {
   background: linear-gradient(130deg, #123663 0%, #174680 58%, #1f5ca4 100%);
